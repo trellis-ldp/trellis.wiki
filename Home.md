@@ -42,6 +42,8 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * PUT-on-create will fail if the parent resource (via directory containment) either doesn't exist or isn't a LDPC. If the PUT succeeds, then `ldp:contains` triples will be added to the parent resource, the object of which will be the newly created LDPR.
 
+* There are no "PairTree" resources.
+
 ### At Risk features
 
 * Trellis MAY support audit-related triples with a Prefer header.
