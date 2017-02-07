@@ -1,4 +1,6 @@
-A list of differences between Trellis and the Modeshape-based reference implementation of Fedora
+# Comparison of Trellis and Fedora-on-Modeshape
+
+Below is a list of differences between Trellis and the Modeshape-based reference implementation of Fedora.
 
 * Trellis contains no server-managed triples. Other than LDP-containment and -membership triples, whatever triples a user puts into a resource is what is part of the representation. In Trellis, much of what constitutes "server managed triples" are pushed into HTTP headers or simply removed.
 
@@ -38,7 +40,7 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 
 * A `Prefer: return=minimal` header will respond with a 204 (No Content) status code.
 
-## At Risk features
+### At Risk features
 
 * Trellis MAY support audit-related triples with a Prefer header.
 
