@@ -31,3 +31,5 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 * Trellis implements a messaging format based on the Activity Streams 2.0 specification, in conformance with the Fedora specification.
 
 * Trellis does not use `/fcr:metadata` URIs for LDP-NR descriptions.
+
+* Trellis MAY support audit-related triples with a Prefer header (this feature is most certainly at-risk at this point).
