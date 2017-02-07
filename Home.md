@@ -32,7 +32,7 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 
 * Trellis does not use `/fcr:metadata` URIs for LDP-NR descriptions.
 
-* Trellis will support LDP Page requests.
+* Trellis will support LDP Page requests. Only forward traversal will be supported and only the `max-triple-count` parameter will be supported. Any `include` or `omit` preferences used when initiating the paged resource will apply for the entire paged sequence.
 
 * A `Prefer: return=minimal` header will respond with a 204 (No Content) status code.
 
