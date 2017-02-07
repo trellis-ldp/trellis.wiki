@@ -14,15 +14,17 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 
 * Trellis does not support HTTP MOVE or COPY operations, as neither is part of the Fedora or LDP specifications.
 
-* Trellis does not support "backup" or "restore" via HTTP method, again, as neither is part of the Fedora or LDP specifications.
+* Trellis does not support "backup" or "restore" via HTTP methods, again, as neither is part of the Fedora or LDP specifications.
 
 * Trellis has no notion of referential integrity. If the resource at `/foo/bar` doesn't exist, there is no constraint on adding a triple that links to that resource, such as `</some/resource> dc:isPartOf </foo/bar>`.
 
-* Trellis does not enforce restrictions on Tombstone resources. That is, if a resource is DELETEd, there is no restriction on creating a new resource in the same location.
+* Trellis does not enforce restrictions on Tombstone resources. That is, if a resource is `DELETE`d, there is no restriction on creating a new resource in the same location.
 
 * Trellis creates LDP Containment and Membership triples asynchronously.
 
-* Trellis deletes contained resources asynchronously. 
+* Trellis deletes contained resources asynchronously.
+
+* Trellis persists user-supplied triples asynchronously.
 
 * Trellis optionally supports WebAC for Authorization. Users and groups must be represented as URIs. 
 
