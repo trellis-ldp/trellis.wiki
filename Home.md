@@ -4,6 +4,10 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 
 * Trellis resources are created with a `Link: <LDP-uri>; rel="type"` header. In the absence of such a Link header, the server will default to the resource type defined in a linked `ldp:constrainedBy` Link header.
 
+* It is possible to create a non-Container `ldp:RDFSource` resource in Trellis.
+
+* Trellis has rules to constrain the RDF triples added to a resource. Those rules include: LDP properties appropriate to the interaction model (e.g. `ldp:insertedContentRelation` can only be added to `ldp:IndirectContainer` resources); certain properties have cardinality restrictions (e.g. `acl:accessControl` and `ldp:inbox`); it is not possible to set the LDP interaction model via RDF triples (i.e anything matching `<> rdf:type ldp:*`).
+
 * With Trellis, clients cannot create/delete Mementos (versions). All changes to the repository create an addressable Memento.
 
 * With Trellis, a resource's LDP resource type cannot be modified via PATCH.
