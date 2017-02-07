@@ -34,7 +34,7 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 
 * Trellis will support LDP Page requests.
 
-* A `Prefer: return=minimal` header will return a 204 (No Content) status code response.
+* A `Prefer: return=minimal` header will respond with a 204 (No Content) status code.
 
 * Trellis MAY support audit-related triples with a Prefer header (this feature is most certainly at-risk at this point).
 
