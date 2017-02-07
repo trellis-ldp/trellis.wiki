@@ -33,3 +33,5 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 * Trellis does not use `/fcr:metadata` URIs for LDP-NR descriptions.
 
 * Trellis MAY support audit-related triples with a Prefer header (this feature is most certainly at-risk at this point).
+
+* Trellis MAY support a synchronous interaction model via Prefer headers (i.e. HTTP operations complete only after all triples have been persisted; this feature is also at-risk)
