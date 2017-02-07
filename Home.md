@@ -18,7 +18,7 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 
 * Trellis has no notion of referential integrity. If the resource at `/foo/bar` doesn't exist, there is no constraint on adding a triple that links to that resource, such as `</some/resource> dc:isPartOf </foo/bar>`.
 
-* Trellis does not enforce restrictions on Tombstone resources. That is, if a resource is `DELETE`d, there is no restriction on creating a new resource in the same location.
+* Trellis does not enforce restrictions on Tombstone resources. That is, if a resource is DELETEd, there is no restriction on creating a new resource in the same location.
 
 * Trellis creates LDP Containment and Membership triples asynchronously.
 
