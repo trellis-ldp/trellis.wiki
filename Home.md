@@ -38,6 +38,8 @@ A list of differences between Trellis and the Modeshape-based reference implemen
 
 * A `Prefer: return=minimal` header will respond with a 204 (No Content) status code.
 
-* Trellis MAY support audit-related triples with a Prefer header (this feature is most certainly at-risk at this point).
+## At Risk features
 
-* Trellis MAY support a synchronous interaction model via Prefer headers (i.e. HTTP operations complete only after all triples have been persisted; this feature is also at-risk)
+* Trellis MAY support audit-related triples with a Prefer header.
+
+* Trellis MAY support a synchronous interaction model via Prefer headers (i.e. HTTP operations complete only after all triples have been persisted)
