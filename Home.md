@@ -46,6 +46,8 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * The subject of an LDP-RS that `describes` an LDP-NR will be the URI of that LDP-RS (not the LDP-NR).
 
+* Blank nodes will not be skolemized at `/.well-known/...`. *If* Blank nodes are supported at all, they will be skolemized as hashURIs whose lifecycle is bound to the existence of the resource itself.
+
 ### At Risk features
 
 * Trellis MAY support audit-related triples with a Prefer header.
