@@ -49,5 +49,3 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 ### At Risk features
 
 * Trellis MAY support audit-related triples with a Prefer header.
-
-* Trellis MAY support a synchronous interaction model via Prefer headers (i.e. HTTP operations complete only after all triples have been persisted)
