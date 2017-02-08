@@ -6,6 +6,8 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Trellis resources are created with a `Link: <LDP-uri>; rel="type"` header. In the absence of such a Link header, the server will default to the resource type defined in a linked `ldp:constrainedBy` Link header.
 
+* Trellis resources that are created with `PUT` will fail unless the parent resource (via path hierarchy) already exists and is an `LDPC`. For instance, a `PUT` to create `/a/b/c/d` will fail unless `/a/b/c` already exists (and is an LDP container).
+
 * It is possible to create a non-Container `ldp:RDFSource` resource in Trellis.
 
 * Trellis has rules to constrain the RDF triples added to a resource. Those rules include: LDP properties appropriate to the interaction model (e.g. `ldp:insertedContentRelation` can only be added to `ldp:IndirectContainer` resources); certain properties have cardinality restrictions (e.g. `acl:accessControl` and `ldp:inbox`); it is not possible to set the LDP interaction model via RDF triples (i.e anything matching `<> rdf:type ldp:*`).
