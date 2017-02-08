@@ -44,7 +44,7 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Every addressable resource in the Trellis repository domain will be an LDPR. As a consequence, there are no "PairTree" resources.
 
-* The subject of LDP-RS that `describes` LDP-NRs will be the URI of the LDP-RS (not the LDP-NR).
+* The subject of an LDP-RS that `describes` an LDP-NR will be the URI of that LDP-RS (not the LDP-NR).
 
 ### At Risk features
 
