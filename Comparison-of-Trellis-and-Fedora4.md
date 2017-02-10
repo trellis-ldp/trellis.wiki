@@ -28,11 +28,13 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Trellis does not enforce restrictions on Tombstone resources. That is, if a resource is DELETEd, there is no restriction on creating a new resource in the same location.
 
-* Trellis creates LDP Containment and Membership triples asynchronously.
+* Trellis persists LDP Containment and Membership triples asynchronously.
 
 * Trellis deletes contained resources asynchronously.
 
 * Trellis persists user-supplied triples asynchronously.
+
+* Trellis persists Inbound Reference triples asynchronously.
 
 * Trellis optionally supports WebAC for Authorization. Users and groups must be represented as URIs. 
 
