@@ -10,7 +10,11 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * It is possible to create a non-Container `ldp:RDFSource` resource in Trellis.
 
-* Trellis has rules to constrain the RDF triples added to a resource. Those rules include: LDP properties appropriate to the interaction model (e.g. `ldp:insertedContentRelation` can only be added to `ldp:IndirectContainer` resources); certain properties have cardinality restrictions (e.g. `acl:accessControl` and `ldp:inbox`); it is not possible to set the LDP interaction model via RDF triples (i.e anything matching `<> rdf:type ldp:*`).
+* Trellis has rules to constrain the RDF triples added to a resource. Those rules include: 
+  - LDP properties appropriate to the interaction model (e.g. `ldp:insertedContentRelation` can only be added to `ldp:IndirectContainer` resources)
+  - certain properties have cardinality restrictions (e.g. `acl:accessControl` and `ldp:inbox`)
+  - it is not possible to set the LDP interaction model via RDF triples (i.e anything matching `<> rdf:type ldp:*`)
+  - **Note:** like the Fedora4 software, the single-subject rule applies to resources
 
 * With Trellis, clients cannot create/delete Mementos (versions). All changes to repository resources will create an addressable Memento.
 
