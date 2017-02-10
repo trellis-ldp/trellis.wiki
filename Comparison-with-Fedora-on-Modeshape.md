@@ -54,7 +54,5 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * There are, at present, no plans for Trellis to support `Content-Type: message/external-body` interactions.
 
-### At Risk features
-
-* Trellis MAY support audit-related triples with a Prefer header.
+* Trellis MAY support audit-related triples with a special Prefer header.
 
