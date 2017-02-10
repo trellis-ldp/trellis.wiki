@@ -52,8 +52,9 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Blank nodes will not be skolemized at `/.well-known/...`. *If* Blank nodes are supported at all, they will be skolemized as hashURIs whose lifecycle is bound to the existence of the resource itself.
 
+* There are, at present, no plans for Trellis to support `Content-Type: message/external-body` interactions.
+
 ### At Risk features
 
 * Trellis MAY support audit-related triples with a Prefer header.
 
-* There are no plans for Trellis to support `Content-Type: message/external-body` interactions.
