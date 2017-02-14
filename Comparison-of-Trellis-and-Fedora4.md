@@ -58,5 +58,7 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * There are, at present, no plans for Trellis to support `Content-Type: message/external-body` interactions.
 
+* Trellis support `text/turtle`, `application/n-triples` and `application/ld+json` (probably not `application/rdf+xml`)
+
 * Trellis MAY support audit-related triples with a special Prefer header.
 
