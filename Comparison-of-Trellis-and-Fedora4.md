@@ -46,9 +46,9 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Trellis will support LDP Page requests. Only forward traversal will be supported and only the `max-triple-count` parameter will be supported. Any `include` or `omit` preferences used when initiating the paged resource will apply for the entire paged sequence.
 
-* Trellis will support the W3C Web Annotation protocol if a `oa:annotationService` property is supplied for a resource.
+* Trellis will support the [W3C Web Annotation protocol](https://www.w3.org/TR/annotation-protocol/) if a `oa:annotationService` property is supplied for a resource.
 
-* Trellis will support the W3C Linked Data Notifications protocol if a `ldp:inbox` property is supplied for a resource.
+* Trellis will support the [W3C Linked Data Notifications protocol](https://www.w3.org/TR/ldn/) if a `ldp:inbox` property is supplied for a resource.
 
 * A `Prefer: return=minimal` header will respond with a 204 (No Content) status code.
 
