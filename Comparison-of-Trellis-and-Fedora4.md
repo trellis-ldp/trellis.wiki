@@ -19,7 +19,7 @@ Below is a list of differences between Trellis and the Modeshape-based reference
   - certain properties have cardinality restrictions (e.g. `acl:accessControl` and `ldp:inbox`)
   - it is not possible to set the LDP interaction model via RDF triples (i.e anything matching `<> rdf:type ldp:*`)
 
-* With Trellis, clients cannot create/delete Mementos (versions). All changes to repository resources will create an addressable Memento.
+* With Trellis, clients cannot create/delete/restore Mementos (versions). All changes to repository resources will create an addressable Memento, and clients have no control over that.
 
 * With Trellis, a resource's LDP resource type cannot be modified via PATCH.
 
