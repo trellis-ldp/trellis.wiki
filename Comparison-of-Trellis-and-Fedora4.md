@@ -1,10 +1,12 @@
 Below is a list of differences between Trellis and the Modeshape-based reference implementation of Fedora (Fedora4).
 
-* Trellis contains no server-managed triples. Other than LDP-containment and -membership triples, whatever triples a user puts into a resource is what is part of the representation. In Trellis, much of what constitutes "server managed triples" are pushed into HTTP headers or simply removed.
+* Trellis contains no server-managed triples. Other than LDP-containment and -membership triples, whatever triples a user puts into a resource is what is part of the resource's representation. In Trellis, much of what constitute "server managed triples" are pushed into HTTP headers or simply removed.
 
 * Trellis resources are created with a `Link: <LDP-uri>; rel="type"` header. In the absence of such a Link header, the server will default to the resource type defined in a linked `ldp:constrainedBy` Link header.
 
 * Trellis resources do not enforce a single-subject restriction.
+
+* Trellis does not (and will not) support batch operations. **At the present time, this is in conflict with the draft Fedora API specification**.
 
 * The descriptions of `LDP-NR`s will use hashURIs. So, for a `LDP-NR` at `/my/binary`, the description could be at `/my/binary#description` (the hash fragment will likely be opaque). Clients can request the description by using an `Accept` header with a concrete RDF syntax.
 
@@ -28,6 +30,8 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 * Trellis has no notion of referential integrity. If the resource at `/foo/bar` doesn't exist, there is no constraint on adding a triple that links to that resource, such as `</some/resource> dc:isPartOf </foo/bar>`.
 
 * Trellis does not enforce restrictions on Tombstone resources. That is, if a resource is DELETEd, there is no restriction on creating a new resource in the same location.
+
+* When resources are DELETEd, a 410 will be returned to GET requests, but it will still be possible to retrieve older (Memento) versions. Data stored internally for the resources will continue to persist.
 
 * Trellis persists LDP Containment and Membership triples asynchronously.
 
@@ -59,11 +63,11 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * The subject of an LDP-RS that `describes` an LDP-NR will be the URI of that LDP-RS (not the LDP-NR).
 
-* Blank nodes will not be skolemized at `/.well-known/...`. *If* Blank nodes are supported at all, they will be skolemized as hashURIs whose lifecycle is bound to the existence of the resource itself.
+* Blank nodes will not be skolemized at `/.well-known/...`. It is likely that blank nodes will be supported, but uses should exercise caution when working with them.
 
 * There are, at present, no plans for Trellis to support `Content-Type: message/external-body` interactions (unless such support is mandated by the Fedora spec).
 
 * Trellis will support `text/turtle`, `application/n-triples` and `application/ld+json` (probably not `application/rdf+xml`)
 
-* Trellis MAY support audit-related triples with a special Prefer header.
+* Trellis will support audit-related triples with a special Prefer header. The PROV namespace will be used for this purpose.
 
