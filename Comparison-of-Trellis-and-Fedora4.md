@@ -10,12 +10,10 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * The descriptions of `LDP-NR`s will use hashURIs. So, for a `LDP-NR` at `/my/binary`, the description could be at `/my/binary#description` (the hash fragment will likely be opaque). Clients can request the description by using an `Accept` header with a concrete RDF syntax.
 
-* Trellis resources that are created with `PUT` will fail unless the parent resource (via path hierarchy) already exists and is an `LDPC`. For instance, a `PUT` to create `/a/b/c/d` will fail unless `/a/b/c` already exists (and is an LDP container). **This behavior may change as the API specification is clarified.**
-
 * It is possible to create a non-Container `ldp:RDFSource` resource in Trellis.
 
 * Trellis has rules to constrain the RDF triples added to a resource. Those rules include: 
-  - LDP properties appropriate to the interaction model (e.g. `ldp:insertedContentRelation` can only be added to `ldp:IndirectContainer` resources)
+  - LDP properties appropriate to the interaction model (e.g. `ldp:insertedContentRelation` can only be added to `ldp:IndirectContainer` or `ldp:DirectContainer` resources)
   - certain properties have cardinality restrictions (e.g. `acl:accessControl` and `ldp:inbox`)
   - it is not possible to set the LDP interaction model via RDF triples (i.e anything matching `<> rdf:type ldp:*`)
 
@@ -37,9 +35,9 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Trellis deletes contained resources asynchronously.
 
-* Trellis persists user-supplied triples asynchronously.
-
 * Trellis persists Inbound Reference triples asynchronously.
+
+* Trellis persists user-supplied triples synchronously.
 
 * Trellis optionally supports WebAC for Authorization. Users and groups must be represented as URIs. 
 
@@ -59,9 +57,11 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * PUT-on-create will fail if the parent resource (via directory containment) either doesn't exist or isn't a LDPC. If the PUT succeeds, then `ldp:contains` triples will be added to the parent resource, the object of which will be the newly created LDPR.
 
-* Every addressable resource in the Trellis repository domain will be an LDPR. As a consequence, there are no "PairTree" resources.
+* Every extant, addressable resource in the Trellis repository domain will be an LDPR. As a consequence, there are no "PairTree" resources.
 
-* The subject of an LDP-RS that `describes` an LDP-NR will be the URI of that LDP-RS (not the LDP-NR).
+* As with the Fedora4 software, the subject of an LDP-RS that `describes` an LDP-NR will be the URI of that LDP-NR.
+
+* Trellis repositories can be partitioned into different "roots". All data from the different root nodes will be partitioned into separate locations.
 
 * Blank nodes will not be skolemized at `/.well-known/...`. It is likely that blank nodes will be supported, but uses should exercise caution when working with them.
 
