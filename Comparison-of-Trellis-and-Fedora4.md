@@ -71,3 +71,7 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Trellis will support audit-related triples with a special Prefer header. The PROV namespace will be used for this purpose.
 
+* Trellis will have several models for CREATE and DELETE operations, which can be defined by configuration. The models include:
+    - `CREATE_RECURSIVE`/`DELETE_RECURSIVE`: intermediate resources are automatically created; contained resources are deleted (much like `mkdir -p` and `rm -r`)
+    - `CREATE_CONSTRAINED`/`DELETE_CONSTRAINED`: if intermediate resources do not exist, the create will fail; likewise, if the resource contains other resources, the delete will fail (much like `mkdir` and `rmdir`)
+    - `CREATE_UNCONSTRAINED`/`DELETE_UNCONSTRAINED`: uncontained resources can be created and resources can be deleted without removing any nested resources; this mode can lead to unconnected graphs in a repository
