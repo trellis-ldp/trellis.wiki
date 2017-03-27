@@ -6,7 +6,7 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Trellis resources do not enforce a single-subject restriction.
 
-* Trellis does not (and will not) support batch operations. **At the present time, this is in conflict with the draft Fedora API specification**.
+* Trellis does not (and will not) support batch operations.
 
 * The descriptions of `LDP-NR`s will use hashURIs. So, for a `LDP-NR` at `/my/binary`, the description could be at `/my/binary#description` (the hash fragment will likely be opaque). Clients can request the description by using an `Accept` header with a concrete RDF syntax.
 
