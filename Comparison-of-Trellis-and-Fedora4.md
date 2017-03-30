@@ -1,6 +1,6 @@
 Below is a list of differences between Trellis and the Modeshape-based reference implementation of Fedora (Fedora4).
 
-* Trellis contains no server-managed triples. Other than LDP-containment and -membership triples, whatever triples a user puts into a resource is what is part of the resource's representation. In Trellis, much of what constitute "server managed triples" are pushed into HTTP headers or simply removed.
+* Trellis resources contain no server-managed triples. Other than LDP-containment and -membership triples, whatever triples a user puts into a resource is what is part of the resource's representation. In Trellis, much of what constitute "server managed triples" are pushed into HTTP headers or simply removed.
 
 * Trellis resources are created with a `Link: <LDP-uri>; rel="type"` header. In the absence of such a Link header, the server will default to the resource type defined in a linked `ldp:constrainedBy` Link header.
 
