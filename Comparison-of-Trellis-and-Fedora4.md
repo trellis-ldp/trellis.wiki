@@ -65,7 +65,7 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Blank nodes will not be skolemized at `/.well-known/...`. It is likely that blank nodes will be supported, but uses should exercise caution when working with them.
 
-* There are, at present, no plans for Trellis to support `Content-Type: message/external-body` interactions (unless such support is mandated by the Fedora spec, but even then, it is doubtful that it will be implemented).
+* Trellis will not support `Content-Type: message/external-body` interactions.
 
 * Trellis will support `text/turtle`, `application/n-triples` and `application/ld+json` (probably not `application/rdf+xml`)
 
