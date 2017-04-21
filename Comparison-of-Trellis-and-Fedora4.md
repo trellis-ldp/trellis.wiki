@@ -59,19 +59,17 @@ Below is a list of differences between Trellis and the Modeshape-based reference
 
 * Every extant, addressable resource in the Trellis repository domain will be an LDPR. As a consequence, there are no "PairTree" resources.
 
-* As with the Fedora4 software, the subject of an LDP-RS that `describes` an LDP-NR will be the URI of that LDP-NR.
-
 * Trellis repositories can be partitioned into different "roots". All data from the different root nodes will be partitioned into separate locations.
 
 * Blank nodes will not be skolemized at `/.well-known/...`. It is likely that blank nodes will be supported, but uses should exercise caution when working with them.
 
 * Trellis will not support `Content-Type: message/external-body` interactions.
 
-* Trellis will support `text/turtle`, `application/n-triples` and `application/ld+json` (probably not `application/rdf+xml`)
+* Trellis will support `text/turtle`, `application/n-triples` and `application/ld+json` (but not `application/rdf+xml`)
 
 * Trellis will support audit-related triples with a special Prefer header. The PROV namespace will be used for this purpose.
 
 * Trellis will have several models for CREATE and DELETE operations, which can be defined by configuration. The models include:
     - `CREATE_RECURSIVE`/`DELETE_RECURSIVE`: intermediate resources are automatically created; contained resources are deleted (much like `mkdir -p` and `rm -r`)
     - `CREATE_CONSTRAINED`/`DELETE_CONSTRAINED`: if intermediate resources do not exist, the create will fail; likewise, if the resource contains other resources, the delete will fail (much like `mkdir` and `rmdir`)
-    - `CREATE_UNCONSTRAINED`/`DELETE_UNCONSTRAINED`: uncontained resources can be created and resources can be deleted without removing any nested resources; this mode can lead to unconnected graphs in a repository
+    - `CREATE_UNCONSTRAINED`/`DELETE_UNCONSTRAINED`: uncontained resources can be created and resources can be deleted without removing any nested resources; this mode can lead to unconnected graphs in a repository and will permit such situations as an LDP-NR at /foo and a LDPC at /foo/bar
