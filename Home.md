@@ -1,1 +1,1 @@
-A [comparison](https://github.com/trellis-ldp/trellis/wiki/Comparison-of-Trellis-and-Fedora4) of Trellis and Fedora4
+Trellis is a modular repository system that emphasizes both scalability and conformance with web standards.
