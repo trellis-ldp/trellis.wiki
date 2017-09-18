@@ -12,7 +12,6 @@
   * Conformance with the [SOLID specification](https://github.com/solid/solid-spec)
   * OSGi deployment support
   * Websocket-based notifications as per the SOLID specification
-  * Support for output compression filters (e.g. gzip, deflate)
   * JavaScript "admin" application
   * Camel-based async processing
   * Camel-based integration support
