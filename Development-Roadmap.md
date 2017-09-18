@@ -9,7 +9,6 @@
   * Support for Java 9
 
 0.2.0
-  * Conformance with the [SOLID specification](https://github.com/solid/solid-spec)
   * OSGi deployment support
   * Websocket-based notifications as per the SOLID specification
   * JavaScript "admin" application
