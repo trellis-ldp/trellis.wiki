@@ -4,6 +4,12 @@ Trellis keeps an audit record of all changes to a resource (create, update and d
 
 These triples are read-only: there is no way to change or manipulate them. Blank nodes are used to reference the audit resources. An example resource with audit triples may look like this:
 
+    @prefix as:  <https://www.w3.org/ns/activitystreams#> .
+    @prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+    @prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+    @prefix prov:  <http://www.w3.org/ns/prov#> .
+    @prefix dc:  <http://purl.org/dc/terms/> .
+
     <http://localhost:8080/repository>
             dc:title     "Institutional Repository"@eng ;
             dc:publisher <http://example.com/repository> .
