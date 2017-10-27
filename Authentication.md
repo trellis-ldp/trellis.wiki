@@ -23,7 +23,7 @@ A JWT token appears in a header as:
 
 The token consists of three base64-encoded elements, each separated by a period (`.`). The first component is the JWT header, the second is the JSON claims and the third is a signature of the header and body. If the signature is not valid, the token will be rejected, and it is only possible to validate a signature with the secret key used to sign the token initially.
 
-JWT authentication is configured in Trellis by defining a key (e.g. "secret") and identifying whether that key has already been base64 encoded.
+JWT authentication is configured in Trellis by defining a key and identifying whether that key has already been base64 encoded.
 
 ## Anonymous Authentication
 
