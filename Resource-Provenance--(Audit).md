@@ -10,33 +10,33 @@ These triples are read-only: there is no way to change or manipulate them. Blank
     @prefix prov:  <http://www.w3.org/ns/prov#> .
     @prefix dc:  <http://purl.org/dc/terms/> .
 
-    <http://localhost:8080/repository>
-            dc:title     "Institutional Repository"@eng ;
-            dc:publisher <http://example.com/repository> .
+    <https://example.com/repository/resource>
+            dc:title     "Resource"@eng ;
+            dc:publisher <https://example.com/repository> .
 
-    <http://localhost:8080/repository>
+    <https://example.com/repository/resource>
             prov:wasGeneratedBy  _:b0 .
 
     _:b0    rdf:type                prov:Activity ;
             rdf:type                as:Create ;
-            prov:wasAssociatedWith  <http://example.com/user1> ;
+            prov:wasAssociatedWith  <https://example.com/users/1> ;
             prov:startedAtTime      "2017-10-23T19:23:00.512Z"^^xsd:dateTime ;
             prov:endedAtTime        "2017-10-23T19:23:00.921Z"^^xsd:dateTime .
             
-    <http://localhost:8080/repository>
+    <https://example.com/repository/resource>
             prov:wasGeneratedBy  _:b1 .
 
     _:b1    rdf:type                prov:Activity ;
             rdf:type                as:Update ;
-            prov:wasAssociatedWith  <http://example.com/user2> ;
+            prov:wasAssociatedWith  <https://example.com/users/2> ;
             prov:startedAtTime      "2017-10-23T19:39:54.435Z"^^xsd:dateTime ;
             prov:endedAtTime        "2017-10-23T19:39:54.899Z"^^xsd:dateTime .
 
-    <http://localhost:8080/repository>
+    <https://example.com/repository/resource>
             prov:wasGeneratedBy  _:b2 .
 
     _:b2    rdf:type                prov:Activity ;
             rdf:type                as:Update ;
-            prov:wasAssociatedWith  <http://example.com/user1> ;
+            prov:wasAssociatedWith  <https://example.com/users/1> ;
             prov:startedAtTime      "2017-10-23T19:48:16.076Z"^^xsd:dateTime ;
             prov:endedAtTime        "2017-10-23T19:48:16.188Z"^^xsd:dateTime .
