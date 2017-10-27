@@ -2,7 +2,7 @@ Trellis keeps an audit record of all changes to a resource (create, update and d
 
     Prefer: return=representation; include="http://www.trellisldp.org/ns/trellis#PreferAudit"
 
-These triples are read-only: there is no way to change or manipulate them. Blank nodes are used to reference the audit resources. An example resource with audit triples may look like this:
+These triples are read-only: there is no way to change or manipulate them. Blank nodes are used to reference the activity resources. An example resource with audit triples may look like this:
 
     @prefix as:  <https://www.w3.org/ns/activitystreams#> .
     @prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
