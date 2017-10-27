@@ -1,8 +1,8 @@
-Trellis keeps an audit record of all changes to a resource: create, update and delete. These triples are not part of the default resource representation, but they can be requested with `Prefer` headers.
+Trellis keeps an audit record of all changes to a resource (create, update and delete) by adding provenance triples declaring which agent made changes to a resource at what time. These triples are not part of the default resource representation, but they can be requested with `Prefer` headers.
 
     Prefer: return=representation; include="http://www.trellisldp.org/ns/trellis#PreferAudit"
 
-These triples are read-only: there is no way to change or manipulate these triples. Blank nodes are used to reference the audit resources. An example resource with audit triples may look like this:
+These triples are read-only: there is no way to change or manipulate them. Blank nodes are used to reference the audit resources. An example resource with audit triples may look like this:
 
     <http://localhost:8080/repository>
             dc:title     "Institutional Repository"@eng ;
