@@ -4,13 +4,26 @@ There are three types of Authentication currently supported in Trellis: Anonymou
 
 [JWT Authentication](https://jwt.io) is a token-based authentication mechanism that consists of a set of claims about the user on whose behalf the request is being made. The request is digitally signed with a shared key, known by the trellis server and the server that generates the tokens. This is the recommended way to authenticate users.
 
-In order for Trellis to authenticate users with JWT, it needs to be able to derive a WebID for a user. The best way to do this is by providing a `webid` claim as per the [Solid WebID-OIDC specification](https://github.com/solid/webid-oidc-spec#deriving-webid-uri-from-id-token). Alternately, a client can provide a standard `sub` claim with a URL identifying a user or a combination of `iss` (issuer) and `sub` (subject) to form a webid. For example:
+In order for Trellis to authenticate users with JWT, it needs to be able to derive a WebID for a user. The best way to do this is by providing a `webid` claim as per the [Solid WebID-OIDC specification](https://github.com/solid/webid-oidc-spec#deriving-webid-uri-from-id-token). Alternately, a client can provide a standard `sub` claim with a URL identifying a user or a combination of `iss` (issuer) and `sub` (subject) to form a webid. For example, the simplest token could consist of:
 
     {
-        "webid" : "http://example.com/username",
+        "webid" : "http://example.com/username"
+    }
+
+Or, this would produce the same WebID:
+
+    {
         "sub" : "username",
         "iss" : "http://example.com/"
     }
+
+A JWT token appears in a header as:
+
+    Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ3ZWJpZCI6Imh0dHA6Ly9leGFtcGxlLmNvbS91c2VyIn0.YyVrlxXVQXFtg6euOl7I1GTMwdm7SiHcIZb6L0brBqI
+
+The token consists of three base64-encoded elements, each separated by a period (`.`). The first component is the JWT header, the second is the JSON claims and the third is a signature of the header and body. If the signature is not valid, the token will be rejected, and it is only possible to validate a signature with the secret key used to sign the token initially.
+
+JWT authentication is configured in Trellis by defining a key (e.g. "secret") and identifying whether that key has already been base64 encoded.
 
 ## Anonymous Authentication
 
