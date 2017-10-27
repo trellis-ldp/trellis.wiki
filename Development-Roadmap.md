@@ -13,11 +13,12 @@
   * Websocket-based notifications as per the SOLID specification
   * JavaScript "admin" application
   * Camel-based async processing
+  * Kafka-streams async processing
   * Camel-based integration support
 
 0.3.0
-  * Alternate backend support (e.g. HDFS, Cassandra)
+  * Alternate backend support (e.g. Kafka persistence, HDFS, Cassandra)
 
 0.4.0
-  * Serverless deployment support (e.g. via AWS)
+  * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
 
