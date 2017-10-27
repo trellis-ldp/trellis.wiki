@@ -40,3 +40,5 @@ These triples are read-only: there is no way to change or manipulate them. Blank
             prov:wasAssociatedWith  <https://example.com/users/1> ;
             prov:startedAtTime      "2017-10-23T19:48:16.076Z"^^xsd:dateTime ;
             prov:endedAtTime        "2017-10-23T19:48:16.188Z"^^xsd:dateTime .
+
+If a client is interested in knowing exactly what was changed with each revision, it is possible to combine the data here with the available Mementos advertised in the response headers, comparing the differences between versions.
