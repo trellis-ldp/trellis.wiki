@@ -1,14 +1,21 @@
-The Trellis API unites the concepts of a Key-Value store and the interaction models of a LDP server. This makes it possible for a particular implementation to scale horizontally while supporting a standards-based model for managing resources. The relevant methods in the Trellis API are:
+The Trellis API unites the concepts of a Key-Value store and the interaction models of a LDP server. This makes it possible for a particular implementation to scale horizontally while supporting a standards-based model for managing resources.
 
+In this context, the relevant methods in the Trellis API are:
+
+        /* Try to retrieve a resource */ 
         Optional<Resource> get(IRI);
+
+        /* Try to retrieve a resource at a particular moment in time (Memento) */
         Optional<Resource> get(IRI, Instant);
+
+        /* Update a resource with the provided data */
         Boolean put(IRI, Dataset);
 
 That is, `get` and `put` are the means by which resources are retrieved and manipulated. The semantics of `get` and `put` are also idempotent and scoped to a single resource. Even the non-idempotent HTTP methods (POST and PATCH) are decomposed in the HTTP layer to the much simpler `put` method of the resource service.
 
 By relying on `put` for the manipulation of all resources, an implementation can treat a resource IRI as an opaque key, independent of any implied hierarchy. This means that, in a distributed context, the data of some resource `/foo` may be stored on one set of servers while `/foo/bar` is stored on an entirely different set of servers. 
 
-Making this architectural choice is the cornerstone of Trellis' ability to scale. It also introduces some restrictions on the behaviors a client can expect.
+Making this architectural choice is the cornerstone of Trellis' ability to scale horizontally. It also introduces some restrictions on the behaviors a client can expect.
 
 ## Recursion
 
@@ -27,4 +34,6 @@ Another implication of this is that a client can easily create a disconnected gr
 ## Asynchrony
 
 The Rosid implementation of Trellis makes extensive use of asynchrony when persisting resources, particularly LDP Containment and Membership triples. Depending on the configuration of the async processor, this could mean that such triples are not visible to clients until a later time, though typically that lag will be measured in only a few seconds. This makes writes much faster, and it allows the persistence layer some level of flexibility in terms of eventual consistency.
+
+In general, a client can expect that operations on a single resource to be synchronous; any operations that cause another resource to change may be handled asynchronously. However, a Trellis server can also be configured such that even interactions on a particular resource are persisted asynchronously.
 
