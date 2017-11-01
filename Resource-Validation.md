@@ -6,7 +6,7 @@ Trellis supports [RFC 3230: Instance Digests in HTTP](https://tools.ietf.org/htm
 
 For any `GET` or `HEAD` requests on a LDP-NR, a client can supply a `Want-Digest` header with one or more accompanying algorithms:
 
-    Want-Digest: md5, sha
+    Want-Digest: md5, sha-256
 
 If a supported algorithm is provided, the response will include a `Digest` header, identifying the algorithm that was used:
 
