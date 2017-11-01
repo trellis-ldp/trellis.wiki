@@ -1,6 +1,6 @@
 When Trellis resources are created, modified or deleted, a notification is made available, describing the change. One purpose of this feature is to support external integrations, such as indexing content in a triple store or search engine.
 
-These notifications are serialized as JSON-LD and conform to the [W3C Activity Streams](https://www.w3.org/TR/activitystreams-core/) specification. Any consumer of these notifications should be capable of reading this format.
+These notifications are serialized as [JSON-LD](https://json-ld.org/) and conform to the [W3C Activity Streams](https://www.w3.org/TR/activitystreams-core/) specification. Any consumer of these notifications should be capable of reading this format.
 
 For example, a modification event might look like this:
 
