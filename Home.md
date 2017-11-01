@@ -1,1 +1,1 @@
-Trellis is a modular repository system that emphasizes both scalability and conformance with web standards.
+Trellis is a modular LDP server that emphasizes both scalability and conformance with web standards.
