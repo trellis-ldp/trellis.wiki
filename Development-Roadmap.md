@@ -1,4 +1,4 @@
-0.1.0 Initial Release
+0.1.0 Initial Release ([HTTP application](https://github.com/trellis-ldp/trellis-app/releases/tag/trellis-app-0.1.0), [Async processor](https://github.com/trellis-ldp/trellis-rosid-file-streaming/releases/tag/trellis-rosid-file-streaming-0.1.0))
 
   * Conformance with the [W3C Linked Data Platform](https://www.w3.org/TR/ldp/)
   * Conformance with [RFC 7089](https://tools.ietf.org/html/rfc7089) (HTTP Framework for Time-Based Access to Resource States -- Memento)
