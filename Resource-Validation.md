@@ -22,4 +22,4 @@ For `PUT` and `POST` requests in which a binary (LDP-NR) resource is created or 
 
 ## Supported algorithms
 
-Trellis supports the `md5` algorithm.
+Trellis supports the `md5`, `sha-256` and `sha-512` algorithms.
