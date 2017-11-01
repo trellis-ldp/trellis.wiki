@@ -9,8 +9,7 @@
   * Support for Java 9
 
 0.2.0
-  * OSGi deployment support
-  * Websocket-based notifications as per the SOLID specification
+  * OSGi deployment support (requires a commons-rdf 0.5.0 release)
   * JavaScript "admin" application
   * Camel-based async processing
   * Kafka-streams async processing
@@ -18,6 +17,8 @@
 
 0.3.0
   * Alternate backend support (e.g. Kafka persistence, HDFS, Cassandra)
+  * Websocket-based notifications as per the SOLID specification
+  
 
 0.4.0
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
