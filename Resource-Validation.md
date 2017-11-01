@@ -19,3 +19,7 @@ For digital preservation workflows, it is recommended that the value of this hea
 ## Write requests
 
 For `PUT` and `POST` requests in which a binary (LDP-NR) resource is created or modified, a `Digest` header can be supplied in the client request. The server will compare the value of the supplied header with a digest that it computes on the resource body. If the two align, the resource will be created or modified; if not, an error will be reported (HTTP 400 Bad Request).
+
+## Supported algorithms
+
+Trellis supports the `md5` algorithm.
