@@ -8,7 +8,7 @@ In order for Trellis to authenticate users with JWT, it needs to be able to deri
 
 ```javascript
 {
-    "webid" : "http://example.com/username"
+    "webid": "http://example.com/username"
 }
 ```
 
@@ -16,8 +16,8 @@ Or, this would produce the same WebID:
 
 ```javascript
 {
-    "sub" : "username",
-    "iss" : "http://example.com/"
+    "sub": "username",
+    "iss": "http://example.com/"
 }
 ```
 
