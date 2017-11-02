@@ -14,7 +14,7 @@ For content that is stored for years or decades, it is often important to be abl
 
 ## Authentication and Authorization
 
-Clients can authenticate to a Trellis repository with basic auth, token-based (JWT) auth or they can access the server anonymously. Each mechanism can be turned on or off with a runtime configuration. More information about how Trellis authenticates users can be found on the [Authentication](https://github.com/trellis-ldp/trellis/wiki/Authentication) page.
+Clients can authenticate to a Trellis repository with basic auth, token-based (JWT) auth or they can access the server anonymously. Each mechanism can be turned on or off with some simple runtime configuration values. More information about how Trellis authenticates users can be found on the [Authentication](https://github.com/trellis-ldp/trellis/wiki/Authentication) page.
 
 After a client is authenticated and a WebID is assigned to the agent, Authorization decisions can be controlled with WebAC, an RDF vocabulary for defining access to resources. For more information and examples, please visit the [Authorization](https://github.com/trellis-ldp/trellis/wiki/Authorization) page.
 
