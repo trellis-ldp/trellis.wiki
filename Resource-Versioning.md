@@ -2,7 +2,9 @@ Trellis keeps track of every change made to a resource. It stores this efficient
 
 For instance, given a resource at `https://example.org/repository/resource`, a client can begin a datetime negotiation by adding the header `Accept-Datetime` to its request.
 
-    Accept-Datetime: Mon, 30 Oct 2017 20:15:00 GMT
+```http
+Accept-Datetime: Mon, 30 Oct 2017 20:15:00 GMT
+```
 
 For those familiar with the Memento standard, each resource serves as its own `timegate`. (A TimeGate is a special resource type that allows datetime negotiation via the `Accept-Datetime` header).
 
@@ -10,7 +12,9 @@ The response will be a redirect to a particular Memento (i.e. version) such as `
 
 The value of the `version` parameter is just a UNIX timestamp with millisecond precision. Provided that the timestamp is a valid value, it will be used to generate the resource representation. That resource will advertise the fact that it is a Memento with a `Memento-Datetime` header:
 
-    Memento-Datetime Wed, 25 Oct 2017 00:00:00 GMT
+```http
+Memento-Datetime Wed, 25 Oct 2017 00:00:00 GMT
+```
 
 Memento resources are _always_ immutable. They are exact versions of the resource at the given moment in time. It is also not possible to change or delete them using the standard LDP operations. A client will notice the lack of `POST`, `PUT`, `PATCH` and `DELETE` in the `Allow` header in these responses. Such methods are also absent from an `OPTIONS` response to a Memento resource.
 
