@@ -16,7 +16,7 @@ When Non-RDF (binary) resources are added, a corresponding RDF resource is creat
 Accept: application/ld+json;q=1.0, text/turtle;q=0.5
 ```
 
-### Manipulating resource representations
+### Resource representations
 
 The default representation of a resource will contain user-managed triples, containment triples (if any) and membership triples (if any). By using a `Prefer` header in the request, it is possible to manipulate which triples to include or exclude from that representation. It is also possible to add categories of triples that are typically excluded from responses, such as audit triples:
 
