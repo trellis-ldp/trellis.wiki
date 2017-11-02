@@ -6,7 +6,7 @@ There are three types of Authentication currently supported in Trellis: Anonymou
 
 In order for Trellis to authenticate users with JWT, it needs to be able to derive a WebID for a user. The best way to do this is by providing a `webid` claim as per the [Solid WebID-OIDC specification](https://github.com/solid/webid-oidc-spec#deriving-webid-uri-from-id-token). Alternately, a client can provide a [standard](https://www.iana.org/assignments/jwt/jwt.xhtml) `sub` claim with a URL identifying a user or a combination of `iss` (issuer) and `sub` (subject) to form a WebID. For example, the simplest token could consist of:
 
-```json
+```javascript
 {
     "webid" : "http://example.com/username"
 }
@@ -14,7 +14,7 @@ In order for Trellis to authenticate users with JWT, it needs to be able to deri
 
 Or, this would produce the same WebID:
 
-```json
+```javascript
 {
     "sub" : "username",
     "iss" : "http://example.com/"
