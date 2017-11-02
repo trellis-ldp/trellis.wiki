@@ -14,7 +14,7 @@
 
 **Status**: in progress
 
-  * OSGi deployment support (requires a commons-rdf 0.5.0 release)
+  * OSGi deployment support
   * JavaScript "admin" application
   * Camel-based async processing
   * Kafka-streams async processing
