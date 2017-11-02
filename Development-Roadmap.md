@@ -19,6 +19,7 @@
   * Camel-based async processing
   * Kafka-streams async processing
   * Camel-based integration support
+  * Document HTTP/2 support
 
 ## 0.3.0
   * Alternate backend support (e.g. Kafka persistence, HDFS, Cassandra)
