@@ -13,7 +13,7 @@ The response will be a redirect to a particular Memento (i.e. version) such as `
 The value of the `version` parameter is just a UNIX timestamp with millisecond precision. Provided that the timestamp is a valid value, it will be used to generate the resource representation. That resource will advertise the fact that it is a Memento with a `Memento-Datetime` header:
 
 ```http
-Memento-Datetime Wed, 25 Oct 2017 00:00:00 GMT
+Memento-Datetime: Wed, 25 Oct 2017 00:00:00 GMT
 ```
 
 Memento resources are _always_ immutable. They are exact versions of the resource at the given moment in time. It is also not possible to change or delete them using the standard LDP operations. A client will notice the lack of `POST`, `PUT`, `PATCH` and `DELETE` in the `Allow` header in these responses. Such methods are also absent from an `OPTIONS` response to a Memento resource.
