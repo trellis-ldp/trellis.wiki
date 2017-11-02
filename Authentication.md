@@ -6,22 +6,28 @@ There are three types of Authentication currently supported in Trellis: Anonymou
 
 In order for Trellis to authenticate users with JWT, it needs to be able to derive a WebID for a user. The best way to do this is by providing a `webid` claim as per the [Solid WebID-OIDC specification](https://github.com/solid/webid-oidc-spec#deriving-webid-uri-from-id-token). Alternately, a client can provide a [standard](https://www.iana.org/assignments/jwt/jwt.xhtml) `sub` claim with a URL identifying a user or a combination of `iss` (issuer) and `sub` (subject) to form a WebID. For example, the simplest token could consist of:
 
-    {
-        "webid" : "http://example.com/username"
-    }
+```json
+{
+    "webid" : "http://example.com/username"
+}
+```
 
 Or, this would produce the same WebID:
 
-    {
-        "sub" : "username",
-        "iss" : "http://example.com/"
-    }
+```json
+{
+    "sub" : "username",
+    "iss" : "http://example.com/"
+}
+```
 
 Other claims may be present, but they will be ignored by Trellis.
 
 A JWT token appears in a header as:
 
-    Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ3ZWJpZCI6Imh0dHA6Ly9leGFtcGxlLmNvbS91c2VyIn0.YyVrlxXVQXFtg6euOl7I1GTMwdm7SiHcIZb6L0brBqI
+```http
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ3ZWJpZCI6Imh0dHA6Ly9leGFtcGxlLmNvbS91c2VyIn0.YyVrlxXVQXFtg6euOl7I1GTMwdm7SiHcIZb6L0brBqI
+```
 
 The token consists of three Base64-encoded elements, each separated by a period (`.`). The first component is the JWT header, the second is the JSON claims and the third is a signature of the header and body. If the signature is not valid, the token will be rejected, and it is only possible to validate a signature with the secret key used to sign the token initially.
 
