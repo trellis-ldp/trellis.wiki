@@ -16,12 +16,14 @@ This resource may or may not exist. If it doesn't exist, the WebAC enforcement a
 
 When WebAC is in effect, that `?ext=acl` resource can only be accessed or modified if the given user agent has the `acl:Control` privilege on the resource. If so, an `acl:Authorization` statement can be added to the resource:
 
-    @prefix acl: <http://www.w3.org/ns/auth/acl#>.
-    
-    <#authorization> a acl:Authorization ;
-        acl:mode acl:Read, acl:Write ;
-        acl:accessTo <https://example.org/repository/resource> ;
-        acl:agent <https://example.org/users/1>, <https://example.org/users/2> .
+```ttl
+@prefix acl: <http://www.w3.org/ns/auth/acl#>.
+
+<#authorization> a acl:Authorization ;
+    acl:mode acl:Read, acl:Write ;
+    acl:accessTo <https://example.org/repository/resource> ;
+    acl:agent <https://example.org/users/1>, <https://example.org/users/2> .
+```
 
 This will give `https://example.org/users/1` and `https://example.org/users/2` read and write access to the resource at `https://example.org/repository/resource`. Those users, however, will not be able to modify the ACL resource itself, since they lack the `acl:Control` mode.
 
@@ -31,14 +33,15 @@ The other possible acl mode is `acl:Append`, which is somewhat like `acl:Write` 
 
 It is possible to make a resource publicly accessible by adding the triple `<> acl:agentClass foaf:Agent` to an Authorization statement. For example:
 
-    @prefix acl: <http://www.w3.org/ns/auth/acl#>.
-    @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-    
-    <#authorization>
-        a acl:Authorization;
-        acl:agentClass foaf:Agent;  # everyone
-        acl:mode acl:Read;  # has Read-only access
-        acl:accessTo <https://example.org/repository/resource> . # the resource
+```ttl
+@prefix acl: <http://www.w3.org/ns/auth/acl#>.
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+<#authorization> a acl:Authorization;
+    acl:agentClass foaf:Agent;  # everyone
+    acl:mode acl:Read;  # has Read-only access
+    acl:accessTo <https://example.org/repository/resource> . # the resource
+```
 
 ## Default Authorization statement
 
