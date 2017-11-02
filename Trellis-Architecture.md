@@ -2,14 +2,16 @@ The Trellis API unites the concepts of a Key-Value store and the interaction mod
 
 In this context, the relevant methods in the Trellis API are:
 
-        /* Try to retrieve a resource */ 
-        Optional<Resource> get(IRI);
+```java
+/* Try to retrieve a resource */ 
+Optional<Resource> get(IRI);
 
-        /* Try to retrieve a resource at a particular moment in time (Memento) */
-        Optional<Resource> get(IRI, Instant);
+/* Try to retrieve a resource at a particular moment in time (Memento) */
+Optional<Resource> get(IRI, Instant);
 
-        /* Update a resource with the provided data */
-        Boolean put(IRI, Dataset);
+/* Update a resource with the provided data */
+Boolean put(IRI, Dataset);
+```
 
 That is, `get` and `put` are the means by which resources are retrieved and manipulated. The semantics of `get` and `put` are also idempotent and scoped to a single resource. Even the non-idempotent HTTP methods (POST and PATCH) are decomposed in the HTTP layer to the much simpler `put` method of the resource service.
 
