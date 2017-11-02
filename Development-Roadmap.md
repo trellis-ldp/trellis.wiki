@@ -1,4 +1,4 @@
-0.1.0 Initial Release ([HTTP application](https://github.com/trellis-ldp/trellis-app/releases/tag/trellis-app-0.1.0), [Async processor](https://github.com/trellis-ldp/trellis-rosid-file-streaming/releases/tag/trellis-rosid-file-streaming-0.1.0))
+## 0.1.0 Initial Release ([HTTP application](https://github.com/trellis-ldp/trellis-app/releases/tag/trellis-app-0.1.0), [Async processor](https://github.com/trellis-ldp/trellis-rosid-file-streaming/releases/tag/trellis-rosid-file-streaming-0.1.0))
 
   * Conformance with the [W3C Linked Data Platform](https://www.w3.org/TR/ldp/)
   * Conformance with [RFC 7089](https://tools.ietf.org/html/rfc7089) (HTTP Framework for Time-Based Access to Resource States -- Memento)
@@ -8,18 +8,18 @@
   * Containerless Deployment
   * Support for Java 9
 
-0.2.0
+## 0.2.0
   * OSGi deployment support (requires a commons-rdf 0.5.0 release)
   * JavaScript "admin" application
   * Camel-based async processing
   * Kafka-streams async processing
   * Camel-based integration support
 
-0.3.0
+## 0.3.0
   * Alternate backend support (e.g. Kafka persistence, HDFS, Cassandra)
   * Websocket-based notifications as per the SOLID specification
   
 
-0.4.0
+## 0.4.0
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
 
