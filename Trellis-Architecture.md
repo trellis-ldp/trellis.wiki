@@ -39,3 +39,6 @@ The Rosid implementation of Trellis makes extensive use of asynchrony when persi
 
 In general, a client can expect that operations on a single resource to be synchronous; any operations that cause another resource to change may be handled asynchronously. However, a Trellis server can also be configured such that even interactions on a particular resource are persisted asynchronously.
 
+## Abstract Diagram
+
+[[https://github.com/trellis-ldp/trellis-deployment/blob/master/docs/TrellisLDPDiagram.png|alt=TrellisDiagram]]
