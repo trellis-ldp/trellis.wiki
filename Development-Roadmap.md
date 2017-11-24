@@ -22,7 +22,7 @@
   * Document HTTP/2 support
 
 ## 0.3.0
-  * Alternate backend support (e.g. Kafka persistence, HDFS, Cassandra)
+  * Alternate backend support (e.g. Bookkeeper, Kafka persistence, HDFS, Cassandra)
   * Websocket-based notifications as per the SOLID specification
   
 
