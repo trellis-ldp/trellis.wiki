@@ -10,7 +10,9 @@
   * Containerless Deployment
   * Support for Java 9
 
-## 0.2.0 (complete -- no release)
+## 0.2.0
+
+**Status**: complete -- no release
 
   * Reorganization of codebase
 
