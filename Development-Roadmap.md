@@ -10,22 +10,24 @@
   * Containerless Deployment
   * Support for Java 9
 
-## 0.2.0
+## 0.2.0 (complete -- no release)
+
+  * Reorganization of codebase
+
+## 0.3.0 
 
 **Status**: in progress
 
   * OSGi deployment support
-  * JavaScript "admin" application
-  * Camel-based async processing
-  * Kafka-streams async processing
   * Camel-based integration support
   * Document HTTP/2 support
 
-## 0.3.0
-  * Alternate backend support (e.g. Bookkeeper, Kafka persistence, HDFS, Cassandra)
-  * Websocket-based notifications as per the SOLID specification
-  
-
 ## 0.4.0
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
-
+  * Alternate backend support (e.g. Bookkeeper, Kafka persistence, HDFS, Cassandra)
+  
+## 0.5.0
+  * JavaScript "admin" application
+  * Camel-based async processing
+  * Kafka-streams async processing
+  * Websocket-based notifications as per the SOLID specification
