@@ -27,3 +27,40 @@ Each Trellis resource will also advertise a list of versions it makes available 
 A client can also request a TimeMap resource by following the `Link: <timemap-url>; rel="timemap"` header. In Trellis, that will always be the URL of a resource followed by `?ext=timemap`. This resource is a full-fledged `LDP-RS` though it is immutable. The TimeMap resource describes all Memento resources for a given LDP-Resource, including its location and the datetime dimensions of the resource. In addition to generating representations as RDF (using the `PROV-O` vocabulary), TimeMaps also produce representations in a `application/link-format` serialization. Each serialization provides exactly the same data.
 
 If a client can retrieve a resource an any arbitrary point in time, a logical question is: why are certain moments in time included in the TimeMap? In Trellis, there is a simple rule: whenever a resource is directly modified by a client, there will be a new entry in the TimeMap. If a resource changes only because of a change in Containment or Membership triples, that will not create a new entry in the TimeMap.
+
+A sample TimeMap serialization is below:
+
+```turtle
+@prefix memento: <http://mementoweb.org/ns#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+
+<resource> a memento:OriginalResource, memento:TimeGate ;
+  memento:timegate <resource> ;
+  memento:timemap <resource?ext=timemap> ;
+  memento:memento <resource?version=1> , <resource?version=2> , <resource?version=3> .
+
+<resource?ext=timemap> a memento:TimeMap ;
+  time:hasBeginning <http://reference.data.gov.uk/id/gregorian-instant/2004-04-12T13:20:00> ;
+  time:hasEnd <http://reference.data.gov.uk/id/gregorian-instant/2012-06-02T11:51:00> .
+
+<resource?version=1> a memento:Memento ;
+  memento:original <resource> ;
+  memento:timegate <resource> ;
+  memento:timemap <resource?ext=timemap> ;
+  time:hasTime <http://reference.data.gov.uk/id/gregorian-instant/2004-04-12T13:20:00> ;
+  memento:memento-datetime "2004-04-12T13:20:00Z"^^xsd:dateTimeStamp .
+
+<resource?version=2> a memento:Memento ;
+  memento:original <resource> ;
+  memento:timegate <resource> ;
+  memento:timemap <resource?ext=timemap> ;
+  time:hasTime <http://reference.data.gov.uk/id/gregorian-instant/2007-01-02T17:42:00> ;
+  memento:memento-datetime "2007-01-02T17:42:00Z"^^xsd:dateTimeStamp .
+
+<resource?version=3> a memento:Memento ;
+  memento:original <resource> ;
+  memento:timegate <resource> ;
+  memento:timemap <resource?ext=timemap> ;
+  time:hasTime <http://reference.data.gov.uk/id/gregorian-instant/2012-06-02T11:51:00> ;
+  memento:memento-datetime "2012-06-02T11:51:00Z"^^xsd:dateTimeStamp .
+```
