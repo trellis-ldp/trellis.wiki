@@ -1,4 +1,4 @@
-## 0.1.0 Initial Release
+## Fall 2017 Initial Release
 
 **Status**: complete (Nov 1, 2017: [HTTP application](https://github.com/trellis-ldp/trellis-app/releases/tag/trellis-app-0.1.0), [Async processor](https://github.com/trellis-ldp/trellis-rosid-file-streaming/releases/tag/trellis-rosid-file-streaming-0.1.0))
 
@@ -10,28 +10,23 @@
   * Containerless Deployment
   * Support for Java 9
 
-## 0.2.0
+## Winter 2018
 
-**Status**: complete -- no release
-
-  * Reorganization of codebase
-
-## 0.3.0 
-
-**Status**: complete (Jan 5, 2018: [Trellis Application](https://github.com/trellis-ldp/trellis-rosid/releases/tag/trellis-rosid-0.3.0))
+**Status**: complete (Jan 5, 2018: [Trellis Application/0.3](https://github.com/trellis-ldp/trellis-rosid/releases/tag/trellis-rosid-0.3.0))
 
   * OSGi deployment support
   * Camel-based integration support
   * Document HTTP/2 support
 
-## 0.4.0
+## Spring 2018
 
 **Status**: In progress
 
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
   * Alternate backend support (e.g. Bookkeeper, Kafka persistence, HDFS, Cassandra)
   
-## 0.5.0
+## Summer 2018
+
   * JavaScript "admin" application
   * Camel-based async processing
   * Kafka-streams async processing
