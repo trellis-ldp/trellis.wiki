@@ -4,7 +4,7 @@ In Karaf, these features can be installed after first provisioning a concrete RD
 
 ```
 feature:repo-add mvn:org.apache.jena/jena-osgi-features/3.6.0/xml/features
-feature:repo-add mvn:org.trellisldp/trellis-karaf/0.5.0/xml/features
+feature:repo-add mvn:org.trellisldp/trellis-karaf/0.5.1/xml/features
 feature:install commons-rdf-jena
 ```
 
