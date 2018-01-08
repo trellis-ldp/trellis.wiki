@@ -18,13 +18,16 @@
 
 ## 0.3.0 
 
-**Status**: in progress
+**Status**: complete (Jan 5, 2018): [Trellis Application](https://github.com/trellis-ldp/trellis-rosid/releases/tag/trellis-rosid-0.3.0)
 
   * OSGi deployment support
   * Camel-based integration support
   * Document HTTP/2 support
 
 ## 0.4.0
+
+**Status**: In progress
+
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
   * Alternate backend support (e.g. Bookkeeper, Kafka persistence, HDFS, Cassandra)
   
