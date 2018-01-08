@@ -8,7 +8,7 @@
   * Conformance with [SOLID Web ACL](https://github.com/solid/solid-spec#authorization-and-access-control) (Authorization and Access Control)
   * Conformance with [RFC 3230](https://tools.ietf.org/html/rfc3230) (instance digests in HTTP)
   * Containerless Deployment
-  * Support for Java 9
+  * Java 9 support
 
 ## Winter 2018
 
@@ -24,6 +24,7 @@
 
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
   * Alternate backend support (e.g. Bookkeeper, Kafka persistence, HDFS, Cassandra)
+  * Java 10 support
   
 ## Summer 2018
 
