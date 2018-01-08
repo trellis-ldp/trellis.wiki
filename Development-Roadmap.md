@@ -1,6 +1,6 @@
 ## 0.1.0 Initial Release
 
-**Status**: complete (Nov 1, 2017): [HTTP application](https://github.com/trellis-ldp/trellis-app/releases/tag/trellis-app-0.1.0), [Async processor](https://github.com/trellis-ldp/trellis-rosid-file-streaming/releases/tag/trellis-rosid-file-streaming-0.1.0))
+**Status**: complete (Nov 1, 2017: [HTTP application](https://github.com/trellis-ldp/trellis-app/releases/tag/trellis-app-0.1.0), [Async processor](https://github.com/trellis-ldp/trellis-rosid-file-streaming/releases/tag/trellis-rosid-file-streaming-0.1.0))
 
   * Conformance with the [W3C Linked Data Platform](https://www.w3.org/TR/ldp/)
   * Conformance with [RFC 7089](https://tools.ietf.org/html/rfc7089) (HTTP Framework for Time-Based Access to Resource States -- Memento)
@@ -18,7 +18,7 @@
 
 ## 0.3.0 
 
-**Status**: complete (Jan 5, 2018): [Trellis Application](https://github.com/trellis-ldp/trellis-rosid/releases/tag/trellis-rosid-0.3.0)
+**Status**: complete (Jan 5, 2018: [Trellis Application](https://github.com/trellis-ldp/trellis-rosid/releases/tag/trellis-rosid-0.3.0))
 
   * OSGi deployment support
   * Camel-based integration support
