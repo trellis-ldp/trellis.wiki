@@ -10,7 +10,7 @@ Optional<Resource> get(IRI);
 Optional<Resource> get(IRI, Instant);
 
 /* Update a resource with the provided data */
-Boolean put(IRI, Dataset);
+Boolean put(IRI, IRI, Dataset);
 ```
 
 That is, `get` and `put` are the means by which resources are retrieved and manipulated. The semantics of `get` and `put` are also idempotent and scoped to a single resource. Even the non-idempotent HTTP methods (POST and PATCH) are decomposed in the HTTP layer to the much simpler `put` method of the resource service.
