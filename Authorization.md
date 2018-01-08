@@ -47,7 +47,7 @@ It is possible to make a resource publicly accessible by adding the triple `<> a
 
 ## Default Authorization statement
 
-Trellis will generate a default Authorization statement for each repository partition. This statement provides `Read`, `Write` and `Control` access to all users. One should plan to modify this configuration when first setting up a Trellis server.
+Trellis will generate a default Authorization statement for the root resource. This statement provides `Read`, `Write` and `Control` access to all users. One should plan to modify this configuration when first setting up a Trellis server.
 
 ## Unsupported features of WebAC
 
