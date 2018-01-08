@@ -1,12 +1,12 @@
-Trellis is a modular LDP server that emphasizes both scalability and conformance with web standards.
+Trellis is a modular [LDP server](https://www.w3.org/TR/ldp/) that emphasizes both scalability and conformance with web standards.
 
 The [architecture](https://github.com/trellis-ldp/trellis/wiki/Trellis-Architecture) of Trellis supports scaling out a system horizontally, both to support large quantities of data, data redundancy and high server loads. Plans for new features are described in the [Development Roadmap](https://github.com/trellis-ldp/trellis/wiki/Development-Roadmap).
 
 ## Core Features
 
-[Resources are managed](https://github.com/trellis-ldp/trellis/wiki/Resource-Management) by means of a RESTful HTTP API, following the Linked Data Platform specification. Creation, modification and deletion operations are mapped to standard HTTP methods that a client can use to interact with server resources.
+[Resources are managed](https://github.com/trellis-ldp/trellis/wiki/Resource-Management) by means of a RESTful HTTP API, following the [Linked Data Platform specification](https://www.w3.org/TR/ldp/). Creation, modification and deletion operations are mapped to standard HTTP methods that a client can use to interact with server resources.
 
-An HTTP client is also able to retrieve the historical state of a resource at any arbitrary point in time. This is done by following the interaction models of the Memento specification. For more information and examples of how a client interacts with versions of a resource, please refer to the [resource versioning document](https://github.com/trellis-ldp/trellis/wiki/Resource-Versioning).
+An HTTP client is also able to retrieve the historical state of a resource at any arbitrary point in time. This is done by following the interaction models of the [Memento specification](https://tools.ietf.org/html/rfc7089). For more information and examples of how a client interacts with versions of a resource, please refer to the [resource versioning document](https://github.com/trellis-ldp/trellis/wiki/Resource-Versioning).
 
 In addition to accessing historical versions of a resource, it is also useful to understand who made what change at what point in time. This information is made available to HTTP clients with a [provenance (audit) feature](https://github.com/trellis-ldp/trellis/wiki/Resource-Provenance--(Audit)) that is part of every Trellis resource.
 
@@ -20,4 +20,4 @@ After a client is authenticated and a WebID is assigned to the agent, Authorizat
 
 ## External integrations
 
-Trellis does not do everything. There will naturally be a desire to make use of external systems, such as a search engine. Trellis makes it easy to support real-time integrations of such external components by [publishing a notification](https://github.com/trellis-ldp/trellis/wiki/Notifications) every time a resource is added, modified or deleted.
+Trellis does not do everything. There will naturally be a desire to make use of external systems, such as a search engine or a triple store. Trellis makes it easy to support real-time integrations of such external components by [publishing a notification](https://github.com/trellis-ldp/trellis/wiki/Notifications) every time a resource is added, modified or deleted. These notifications conform to the [Activity Streams 2.0 specification](https://www.w3.org/TR/activitystreams-core/).
