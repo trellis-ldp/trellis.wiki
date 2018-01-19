@@ -48,19 +48,19 @@ A sample TimeMap serialization is below:
   memento:timegate <resource> ;
   memento:timemap <resource?ext=timemap> ;
   time:hasTime <http://reference.data.gov.uk/id/gregorian-instant/2004-04-12T13:20:00> ;
-  memento:memento-datetime "2004-04-12T13:20:00Z"^^xsd:dateTimeStamp .
+  memento:mementoDatetime "2004-04-12T13:20:00Z"^^xsd:dateTimeStamp .
 
 <resource?version=2> a memento:Memento ;
   memento:original <resource> ;
   memento:timegate <resource> ;
   memento:timemap <resource?ext=timemap> ;
   time:hasTime <http://reference.data.gov.uk/id/gregorian-instant/2007-01-02T17:42:00> ;
-  memento:memento-datetime "2007-01-02T17:42:00Z"^^xsd:dateTimeStamp .
+  memento:mementoDatetime "2007-01-02T17:42:00Z"^^xsd:dateTimeStamp .
 
 <resource?version=3> a memento:Memento ;
   memento:original <resource> ;
   memento:timegate <resource> ;
   memento:timemap <resource?ext=timemap> ;
   time:hasTime <http://reference.data.gov.uk/id/gregorian-instant/2012-06-02T11:51:00> ;
-  memento:memento-datetime "2012-06-02T11:51:00Z"^^xsd:dateTimeStamp .
+  memento:mementoDatetime "2012-06-02T11:51:00Z"^^xsd:dateTimeStamp .
 ```
