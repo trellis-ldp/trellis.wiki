@@ -8,7 +8,7 @@
   * Conformance with [SOLID Web ACL](https://github.com/solid/solid-spec#authorization-and-access-control) (Authorization and Access Control)
   * Conformance with [RFC 3230](https://tools.ietf.org/html/rfc3230) (instance digests in HTTP)
   * Containerless Deployment
-  * Java 9 support
+  * Java 9 support (i.e. builds/runs on JDK9)
 
 ## Winter 2018
 
@@ -25,7 +25,7 @@
   * Reference implementation (based on Triplestore/local dataset)
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
   * Alternate backend support (e.g. Bookkeeper, Kafka persistence, HDFS, Cassandra)
-  * Java 10 support
+  * Java 10 support (i.e. builds/runs on JDK10)
   * OSGi deployment (where appropriate)
   
 ## Summer 2018
@@ -34,3 +34,7 @@
   * Camel-based async processing
   * Kafka-streams async processing
   * Websocket-based notifications as per the SOLID specification
+
+## Fall 2018
+
+  * Java 11 support: upgrade code to latest java features
