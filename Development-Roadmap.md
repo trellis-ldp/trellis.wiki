@@ -23,10 +23,10 @@
 **Status**: In progress
 
   * Reference implementation (based on Triplestore/local dataset)
+  * OSGi deployment options
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
   * Alternate backend support (e.g. Bookkeeper, Kafka persistence, HDFS, Cassandra)
   * Java 10 support (i.e. builds/runs on JDK10)
-  * OSGi deployment (where appropriate)
   
 ## Summer 2018
 
