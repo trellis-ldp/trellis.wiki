@@ -23,8 +23,7 @@ These triples are read-only: there is no way to change or manipulate them. Blank
 _:b0    rdf:type                prov:Activity ;
         rdf:type                as:Create ;
         prov:wasAssociatedWith  <https://example.com/users/1> ;
-        prov:startedAtTime      "2017-10-23T19:23:00.512Z"^^xsd:dateTime ;
-        prov:endedAtTime        "2017-10-23T19:23:00.921Z"^^xsd:dateTime .
+        prov:atTime             "2017-10-23T19:23:00.512Z"^^xsd:dateTime .
             
 <https://example.com/repository/resource>
         prov:wasGeneratedBy  _:b1 .
@@ -32,8 +31,7 @@ _:b0    rdf:type                prov:Activity ;
 _:b1    rdf:type                prov:Activity ;
         rdf:type                as:Update ;
         prov:wasAssociatedWith  <https://example.com/users/2> ;
-        prov:startedAtTime      "2017-10-23T19:39:54.435Z"^^xsd:dateTime ;
-        prov:endedAtTime        "2017-10-23T19:39:54.899Z"^^xsd:dateTime .
+        prov:atTime             "2017-10-23T19:39:54.435Z"^^xsd:dateTime .
 
 <https://example.com/repository/resource>
         prov:wasGeneratedBy  _:b2 .
@@ -41,8 +39,7 @@ _:b1    rdf:type                prov:Activity ;
 _:b2    rdf:type                prov:Activity ;
         rdf:type                as:Update ;
         prov:wasAssociatedWith  <https://example.com/users/1> ;
-        prov:startedAtTime      "2017-10-23T19:48:16.076Z"^^xsd:dateTime ;
-        prov:endedAtTime        "2017-10-23T19:48:16.188Z"^^xsd:dateTime .
+        prov:atTime             "2017-10-23T19:48:16.076Z"^^xsd:dateTime .
 ```
 
 If a client is interested in knowing exactly what was changed with each revision, it is possible to combine the data here with the available Mementos advertised in the response headers, comparing the differences between versions.
