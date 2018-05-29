@@ -23,6 +23,7 @@
 **Status**: complete (May 25, 2018: [Trellis Application/0.7](https://github.com/trellis-ldp/trellis/releases/tag/trellis-0.7.0))
 
   * Reference implementation (based on Triplestore/local dataset)
+  * Enterprise deployment support
   * OSGi deployment options
   * Code builds and runs on Java 10
   
