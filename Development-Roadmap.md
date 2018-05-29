@@ -33,7 +33,7 @@
 
   * JavaScript [front-end application](https://github.com/trellis-ldp/trellis-ui) based on an RDFJS implementation such as [N3.js](https://github.com/rdfjs/N3.js)
   * Alternate backend support (e.g. JDBC, Cassandra)
-  * Camel-based async processing routes (e.g. elasticsearch, external triplestore)
+  * Camel-based [async processing routes](https://github.com/trellis-ldp/camel-ldp-recipes) (e.g. elasticsearch, external triplestore)
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
   * Websocket-based notifications as per the SOLID specification
 
