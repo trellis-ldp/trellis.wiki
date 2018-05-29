@@ -11,4 +11,5 @@ The Web standards implemented by Trellis include:
   * [W3C RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/rdf11-concepts/)
   * [RFC 7089](https://tools.ietf.org/html/rfc7089) (HTTP Framework for Time-Based Access to Resource States
   * [RFC 3230](https://tools.ietf.org/html/rfc3230) (Instance Digests in HTTP)
+  * [RFC 7519](https://tools.ietf.org/html/rfc7519) (JSON Web Tokens)
   * [SOLID WebAC](https://github.com/solid/solid-spec#authorization-and-access-control) (Authorization and Access Control)
