@@ -20,16 +20,18 @@
 
 ## Spring 2018
 
-**Status**: In progress
+**Status**: complete (May 25, 2018: [Trellis Application/0.7](https://github.com/trellis-ldp/trellis/releases/tag/trellis-0.7.0))
 
   * Reference implementation (based on Triplestore/local dataset)
   * OSGi deployment options
-  * Alternate backend support (e.g. JDBC, Cassandra)
   * Code builds and runs on Java 10
   
 ## Summer 2018
 
+**Status**: in progress
+
   * JavaScript front-end application based on an RDFJS implementation such as [N3.js](https://github.com/rdfjs/N3.js)
+  * Alternate backend support (e.g. JDBC, Cassandra)
   * Camel-based async processing routes (e.g. elasticsearch, external triplestore)
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
   * Websocket-based notifications as per the SOLID specification
