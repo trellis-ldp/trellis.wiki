@@ -4,9 +4,9 @@ The [architecture](https://github.com/trellis-ldp/trellis/wiki/Trellis-Architect
 
 ## Downloads
 
-[Downloads](https://www.trellisldp.org/download.html) and [installation instructions](https://www.trellisldp.org/download.html) are available at the project website. This is the best and easiest way to install Trellis.
+[Downloads](https://www.trellisldp.org/download.html) and [installation instructions](https://www.trellisldp.org/download.html) are available at the project website. This is the best and easiest way to install Trellis on a linux platform.
 
-For non-standard installations, please refer to the [Manual Installation](https://github.com/trellis-ldp/trellis/wiki/Manual-Installation) page.
+For installation on other platforms, please refer to the [Manual Installation](https://github.com/trellis-ldp/trellis/wiki/Manual-Installation) page.
 
 For developers extending Trellis, all Java components are available on Maven Central. They can be included in a Maven project with these coordinates:
 
