@@ -35,7 +35,7 @@
   * Alternate backend support (e.g. JDBC, Cassandra)
   * Camel-based [async processing routes](https://github.com/trellis-ldp/camel-ldp-recipes) (e.g. elasticsearch, external triplestore)
   * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
-  * Websocket-based notifications as per the SOLID specification
+  * Websocket-based notifications as per the [SOLID specification](https://github.com/solid/solid-spec/blob/master/api-websockets.md)
 
 ## Fall 2018
 
