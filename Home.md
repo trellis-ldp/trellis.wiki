@@ -2,7 +2,9 @@ Trellis is a modular [LDP server](https://www.w3.org/TR/ldp/) that emphasizes bo
 
 The [architecture](https://github.com/trellis-ldp/trellis/wiki/Trellis-Architecture) of Trellis supports scaling out a system horizontally, both to support large quantities of data, data redundancy and high server loads. Plans for new features are described in the [Development Roadmap](https://github.com/trellis-ldp/trellis/wiki/Development-Roadmap).
 
-[Downloads](https://www.trellisldp.org/download.html) and installation instructions are available at the project website.
+## Downloads
+
+[Downloads](https://www.trellisldp.org/download.html) and installation instructions are available at the project website. For developers extending Trellis, all components are available on Maven Central.
 
 ## Core Features
 
