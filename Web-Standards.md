@@ -1,4 +1,6 @@
-Trellis is built entirely on a collection of existing Web standards. This leads to a high level of stability in its API as well as participation is an existing ecosystem of tools and practices. The particular standards implemented by Trellis include:
+Trellis is built entirely on a collection of existing Web standards. This leads to a high level of stability in its API as well as participation is an existing ecosystem of tools and practices.
+
+The Web standards implemented by Trellis include:
 
   * [W3C Linked Data Platform](https://www.w3.org/TR/ldp/)
   * [W3C Activity Streams](https://www.w3.org/TR/activitystreams-core/)
