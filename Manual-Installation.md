@@ -1,7 +1,7 @@
 
 The easiest way to install Trellis is to use the pre-built installers described on the [project download page](https://www.trellisldp.org/download.html).
 
-This page describes the steps for installing Trellis manually.
+This page outlines the steps for installing Trellis manually.
 
 ### Installing as a system service
 
