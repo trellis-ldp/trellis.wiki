@@ -35,7 +35,7 @@ JWT authentication is configured in Trellis by defining a key and identifying wh
 
 ## Anonymous Authentication
 
-This is a mechanism for allowing anonymous users to interact with Trellis. Assuming that no `Authorization` header is sent in a request, the effective user will be `http://www.trellisldp.org/ns/trellis#AnonymousUser`. If WebAC authorization is enabled, then one's ability to read from or write to the server will be dependent on the resource's WebAC configuration.
+This is a mechanism for allowing anonymous users to interact with Trellis. Assuming that no `Authorization` header is sent in a request, the effective user will be `http://www.trellisldp.org/ns/trellis#AnonymousAgent`. If WebAC authorization is enabled, then one's ability to read from or write to the server will be dependent on the resource's WebAC configuration.
 
 ## Basic Authentication
 
