@@ -2,6 +2,8 @@ It is often important to verify a resource at a bit level to confirm that no cor
 
 Trellis supports [RFC 3230: Instance Digests in HTTP](https://tools.ietf.org/html/rfc3230) as a method for allowing clients to validate resource bitstreams. This applies only to binary ([LDP-NR](https://www.w3.org/TR/ldp/#dfn-linked-data-platform-non-rdf-source)) resources.
 
+Typically, an external application will keep track of the computed digest value for each resource, allowing one to compare a stored value and a freshly-computed value.
+
 ## Read requests
 
 For any `GET` or `HEAD` requests on a LDP-NR, a client can supply a `Want-Digest` header with one or more accompanying algorithms:
