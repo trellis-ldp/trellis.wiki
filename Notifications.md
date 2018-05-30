@@ -24,7 +24,7 @@ And a creation event might look like this:
   "@context": "https://www.w3.org/ns/activitystreams",
   "id": "urn:uuid:e5297053-52fd-4bed-a840-7ef2ba94f7de",
   "type": ["Create", "http://www.w3.org/ns/prov#Activity"],
-  "actor": ["http://www.trellisldp.org/ns/trellis#AnonymousUser"],
+  "actor": ["http://www.trellisldp.org/ns/trellis#AnonymousAgent"],
   "object": {
     "id": "http://localhost:8080/repository/a290e05a-c09e-4f10-bd0b-3dbcba425e77",
     "type": ["http://www.w3.org/ns/ldp#RDFSource"]
@@ -39,7 +39,7 @@ Finally, this is an example of a delete event:
   "@context": "https://www.w3.org/ns/activitystreams",
   "id": "urn:uuid:d7a418b8-151b-43dc-b5a9-ba1cd5d6f2aa",
   "type": ["Delete","http://www.w3.org/ns/prov#Activity"],
-  "actor":["http://www.trellisldp.org/ns/trellis#RepositoryAdministrator"],
+  "actor":["http://www.trellisldp.org/ns/trellis#AdministratorAgent"],
   "object": {
     "id": "http://localhost:8080/repository/ef29cb34-f112-433b-b944-9eaab268ebac",
     "type": ["http://www.w3.org/ns/ldp#NonRDFSource"]
