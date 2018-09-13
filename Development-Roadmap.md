@@ -34,6 +34,7 @@
   * JavaScript [front-end application](https://github.com/trellis-ldp/trellis-ui) based on an RDFJS implementation such as [N3.js](https://github.com/rdfjs/N3.js)
   * Alternate backend support (e.g. [JDBC](https://github.com/trellis-ldp/trellis-ext-db), Cassandra)
   * Camel-based [async processing routes](https://github.com/trellis-ldp/camel-ldp-recipes) (e.g. elasticsearch, external triplestore)
+  * Code builds and runs on JDK 11
 
 
 ## Fall 2018
