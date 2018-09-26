@@ -1,4 +1,4 @@
-Trellis has been designed to make is straight-forward to implement new persistence layers. Two existing persistence layers build on a Triplestore or a Relational Database.
+Trellis has been designed to make is straightforward to implement new persistence layers. Two existing persistence layers build on a Triplestore or a Relational Database.
 
 The two main interfaces that a persistence layer needs to implement are `org.trellisldp.api.ResourceService` and `org.trellisldp.api.AuditService`. These can be joined into a single class or kept separate; either way is fine.
 
