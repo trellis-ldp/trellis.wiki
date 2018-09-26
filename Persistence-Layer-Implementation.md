@@ -67,3 +67,42 @@ This will find all of the direct containers pointing to the resource in question
 ```turtle
 <membershipResource value> <hasMemberRelation value> <child resourceIRI> .
 ```
+
+For direct containers with `ldp:isMemberOfRelation`, the query is considerably easier. Given that a resource ought to know the identifier for the parent, the query would be similar to:
+
+```sql
+SELECT membershipResource, isMemberOfRelation
+  FROM resources
+  WHERE id=? AND type='DirectContainer' AND isMemberOfRelation IS NOT NULL;
+```
+
+Here, if there is a query result, that will generate a triple of the form on the child resource:
+
+```turtle
+<child resourceIRI> <isMemberOfRelation value> <membershipResource value> .
+```
+
+### Indirect containers
+
+Indirect containers are considerably more complex and resource intensive. Indirect containers will include an additional parameter:
+
+  * `ldp:insertedContentRelation`
+
+If the value of `ldp:insertedContentRelation` is `ldp:MemberSubject`, then the indirect container will behave exactly as a direct container. One can take this into consideration for query efficiency. It is also worth noting that indirect containers will be less likely to use `ldp:isMemberOfRelation`. In fact, using that with a literal value is undefined, and using that with an out-of-domain IRI (e.g. http://example.com) does not make much sense. The existing Trellis persistence layers do not support indirect containers with inverted (`ldp:isMemberOfRelation`) relationships.
+
+In order to support indirect containers, a persistence layer will need to be prepared to query across all the user-managed triples in all the child resources of the indirect container. Some form of secondary index or async processing is useful here.
+
+As with direct containers, finding the membership triples for a resource involves a query to the indirect container that points to the resource in question:
+
+```sql
+SELECT id, membershipResource, hasMemberRelation, insertedContentRelation
+   FROM resources
+   WHERE member=? AND type='IndirectContainer' AND hasMemberRelation IS NOT NULL
+     AND insertedContentRelation IS NOT NULL;
+```
+
+Then, for each result, one would need to find all contained resources for that `id` value. And for each contained resource, one would need to inspect the user-managed triples, looking for any triple with a predicate that equals `insertedContentRelation`. The `object`s of those triples will be used to create membership triples of this form:
+
+```turtle
+<membershipResource value> <hasMemberRelation> <object of matching child triples> .
+```
