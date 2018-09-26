@@ -106,3 +106,7 @@ Then, for each result, one would need to find all contained resources for that `
 ```turtle
 <membershipResource value> <hasMemberRelation> <object of matching child triples> .
 ```
+
+The `trellis-ext-db` project is an RDBMS-based persistence layer for Trellis, and it implements these queries [here](https://github.com/trellis-ldp/trellis-ext-db/blob/master/db/src/main/java/org/trellisldp/ext/db/DBResource.java#L235-L308).
+
+The `trellis-triplestore` persistence layer implements these queries [here](https://github.com/trellis-ldp/trellis/blob/master/components/triplestore/src/main/java/org/trellisldp/triplestore/TriplestoreResource.java#L308-L474).
