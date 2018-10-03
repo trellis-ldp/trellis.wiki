@@ -25,10 +25,10 @@ CompletableFuture<Void> replace(IRI identifier, IRI interactionModel, Dataset da
 The `::replace` method is almost exactly the same as the `::create` method, though it operates on pre-existing resources.
 
 ```java
-CompletableFuture<Void> delete(IRI identifier, IRI interactionModel, Dataset dataset);
+CompletableFuture<Void> delete(IRI identifier, IRI container);
 ```
 
-The `::delete` method will be passed an `interactionModel` value of `ldp:Resource`. The `dataset` will typically be empty. An implementation can choose to completely remove all trace of this resource, if desired.
+The `::delete` method will be passed a `container` value representing the resource's parent (or null if there is no such relationship). An implementation can choose to completely remove all trace of this resource, if desired; alternatively, an implementation may keep track of deleted resources so that subsequent requests return `Resource.SpecialResources.DELETED_RESOURCE` instead of `Resource.SpecialResources.MISSING_RESOURCE`.
 
 ## Managing containment and membership triples
 
