@@ -5,6 +5,7 @@ The configuration keys for each module are described here:
 ### HTTP
 
 * `trellis.http.baseUrl` - A base URL
+* `trellis.http.agent.adminusers` - Users who should be considered admins
 * `trellis.http.cors.alloworigin` - Allowed Origin names (default is `*`)
 * `trellis.http.cors.allowmethods` - Allowed CORS methods
 * `trellis.http.cors.allowheaders` - Allowed CORS headers
