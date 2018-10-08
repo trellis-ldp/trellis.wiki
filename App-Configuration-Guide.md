@@ -1,4 +1,4 @@
-## Configuring Trellis
+## Configuring Trellis Applications
 
 The web application wrapper (Dropwizard.io) makes many [configuration options](http://www.dropwizard.io/1.2.0/docs/manual/configuration.html)
 available. Any of the configuration options defined by Dropwizard can be part of your application's configuration file.
