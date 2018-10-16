@@ -16,7 +16,7 @@ The configuration keys for each module are described here:
 * `trellis.http.cache.revalidate` - Whether cached response must be revalidated
 * `trellis.http.cache.nocache` - Whether to disable cache handling
 * `trellis.http.websubhub` - A websubhub URL
-* `trellis.http.memento.headerdates` - Whether to include Memento date headers (default=true)
+* `trellis.http.memento.headerdates` - Whether to include Memento date headers
 
 ### Authentication
 
