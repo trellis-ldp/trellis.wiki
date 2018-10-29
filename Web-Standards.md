@@ -7,6 +7,7 @@ The Web standards implemented by Trellis include:
   * [RFC 7519](https://tools.ietf.org/html/rfc7519) (JSON Web Tokens)
   * [SOLID WebAC](https://github.com/solid/solid-spec#authorization-and-access-control) (Authorization and Access Control)
   * [W3C Activity Streams](https://www.w3.org/TR/activitystreams-core/)
+  * [W3C JSON-LD](https://www.w3.org/TR/json-ld/)
   * [W3C Linked Data Notifications](https://www.w3.org/TR/ldn/)
   * [W3C Linked Data Platform](https://www.w3.org/TR/ldp/)
   * [W3C RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/rdf11-concepts/)
