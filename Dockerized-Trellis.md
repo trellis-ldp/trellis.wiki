@@ -14,6 +14,8 @@ services:
       - 80:8080
     depends_on:
       - db
+    volumes:
+      - /local/trellis:/opt/trellis
   db:
     image: postgres
     environment:
