@@ -81,13 +81,13 @@ auth:
 | jwt / enabled | true | Whether jwt authentication is enabled |
 | jwt / base64Encoded | false | Whether the key is base64 encoded _(removed in 0.8)_ |
 | jwt / key | (none) | The signing key for JWT tokens |
-| jwt / keyStore | (none) | A file path for a local keystore |
-| jwt / keyStorePassword | (none) | A password for the local keystore |
-| jwt / keyIds | (none) | A list of acceptable key IDs |
-| jwt / jwks | (none) | The URL for a JWKS document |
+| jwt / keyStore | (none) | A file path for a local keystore _(added in 0.8)_ |
+| jwt / keyStorePassword | (none) | A password for the local keystore _(added in 0.8)_ |
+| jwt / keyIds | (none) | A list of acceptable key IDs _(added in 0.8)_ |
+| jwt / jwks | (none) | The URL for a JWKS document _(added in 0.8)_ |
 | basic / enabled | true | Whether basic authentication is enabled |
 | basic / usersFile | (none) | The path to a file where user credentials are stored |
-| realm | trellis | The authentication realm |
+| realm | trellis | The authentication realm _(added in 0.8)_ |
 
 ```yaml
 cors:
