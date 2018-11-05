@@ -13,7 +13,7 @@ resources: /path/to/resources
 
 | Name | Default | Description |
 | ---- | ------- | ----------- |
-| resources | (none) | The path for storing resources. If not defined, an in-memory dataset will be used. If this value begins with `http://` or `https://`, a remote triplestore will be used. |
+| resources | (none) | **Triplestore App only** the path for storing resources. If not defined, an in-memory dataset will be used. If this value begins with `http://` or `https://`, a remote triplestore will be used. |
 
 ```yaml
 binaries: /path/to/binaries
@@ -40,6 +40,14 @@ baseUrl: http://localhost:8080/
 | baseUrl | (none) | A defined baseUrl for resources in this partition. If not defined, the `Host` request header will be used |
 
 ```yaml
+hubUrl: http://hub.example.com/
+```
+
+| Name | Default | Description |
+| ---- | ------- | ----------- |
+| hubUrl | (none) | A SubHub URL to be added to resource headers, if configured |
+
+```yaml
 namespaces: /path/to/namespaces.json
 ```
 
@@ -52,27 +60,34 @@ auth:
     adminUsers: []
     webac:
         enabled: true
-    anon:
-        enabled: true
+        cacheSize: 1000
+        cacheExpireSeconds: 600
     jwt:
         enabled: true
-        base64Encoded: false
-        key: secret
+        key: base64-encoded-secret
     basic:
         enabled: true
         usersFile: /path/to/users.auth
+    realm: trellis
 ```
 
 | Name | Default | Description |
 | ---- | ------- | ----------- |
 | adminUsers | (none) | A list of webIDs that should be given admin access for the purpose of authorization |
 | webac / enabled | true | Whether WebAC authorization is enabled |
-| anon / enabled | false | Whether anonymous authentication is enabled |
+| webac / cacheSize | 1000 | The number of entries stored in an auth cache |
+| webac / cacheExpireSeconds | 600 | The number of seconds to keep cached auth queries |
+| anon / enabled | false | Whether anonymous authentication is enabled _(removed in 0.8)_ |
 | jwt / enabled | true | Whether jwt authentication is enabled |
-| jwt / base64Encoded | false | Whether the key is base64 encoded |
+| jwt / base64Encoded | false | Whether the key is base64 encoded _(removed in 0.8)_ |
 | jwt / key | (none) | The signing key for JWT tokens |
+| jwt / keyStore | (none) | A file path for a local keystore |
+| jwt / keyStorePassword | (none) | A password for the local keystore |
+| jwt / keyIds | (none) | A list of acceptable key IDs |
+| jwt / jwks | (none) | The URL for a JWKS document |
 | basic / enabled | true | Whether basic authentication is enabled |
 | basic / usersFile | (none) | The path to a file where user credentials are stored |
+| realm | trellis | The authentication realm |
 
 ```yaml
 cors:
