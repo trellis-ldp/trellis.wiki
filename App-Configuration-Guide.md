@@ -23,7 +23,9 @@ database:
   url: jdbc:postgresql://db/db-name
 ```
 
-For details on configuring a database connection, please refer to the [Dropwizard manual](https://www.dropwizard.io/1.3.0/docs/manual/configuration.html#database).
+| Name | Default | Description |
+| ---- | ------- | ----------- |
+| database | n/a | For details on configuring a database connection, please refer to the [Dropwizard manual](https://www.dropwizard.io/1.3.0/docs/manual/configuration.html#database). |
 
 ```yaml
 binaries: /path/to/binaries
