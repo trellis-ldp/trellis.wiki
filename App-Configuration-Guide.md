@@ -25,7 +25,7 @@ database:
 
 | Name | Default | Description |
 | ---- | ------- | ----------- |
-| database | (none) | For details on configuring a database connection, please refer to the [Dropwizard manual](https://www.dropwizard.io/1.3.0/docs/manual/configuration.html#database). |
+| database | (none) | **Database App only**: for details on configuring a database connection, please refer to the [Dropwizard manual](https://www.dropwizard.io/1.3.0/docs/manual/configuration.html#database). |
 
 ```yaml
 binaries: /path/to/binaries
