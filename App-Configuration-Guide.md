@@ -13,7 +13,7 @@ resources: /path/to/resources
 
 | Name | Default | Description |
 | ---- | ------- | ----------- |
-| resources | (none) | **Triplestore App only** the path for storing resources. If not defined, an in-memory dataset will be used. If this value begins with `http://` or `https://`, a remote triplestore will be used. |
+| resources | (none) | **Triplestore App only**: the path for storing resources. If not defined, an in-memory dataset will be used. If this value begins with `http://` or `https://`, a remote triplestore will be used. |
 
 ```yaml
 binaries: /path/to/binaries
