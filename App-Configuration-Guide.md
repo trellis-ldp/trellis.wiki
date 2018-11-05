@@ -1,6 +1,6 @@
 ## Configuring Trellis Applications
 
-The web application wrapper (Dropwizard.io) makes many [configuration options](http://www.dropwizard.io/1.2.0/docs/manual/configuration.html)
+The web application wrapper (Dropwizard.io) makes many [configuration options](http://www.dropwizard.io/1.3.0/docs/manual/configuration.html)
 available. Any of the configuration options defined by Dropwizard can be part of your application's configuration file.
 
 The application configuration can typically be found at `/opt/trellis/etc/config.yml`, though if Trellis is installed manually, it may be in a different location.
@@ -14,6 +14,16 @@ resources: /path/to/resources
 | Name | Default | Description |
 | ---- | ------- | ----------- |
 | resources | (none) | **Triplestore App only**: the path for storing resources. If not defined, an in-memory dataset will be used. If this value begins with `http://` or `https://`, a remote triplestore will be used. |
+
+```yaml
+database:
+  driverClass: org.postgresql.Driver
+  user: changeme
+  password: changeme
+  url: jdbc:postgresql://db/db-name
+```
+
+For details on configuring a database connection, please refer to the [Dropwizard manual](https://www.dropwizard.io/1.3.0/docs/manual/configuration.html#database).
 
 ```yaml
 binaries: /path/to/binaries
@@ -176,7 +186,7 @@ assets:
 ## HTTP/2
 
 Trellis supports the [HTTP/2 protocol](https://http2.github.io/faq/). For more information about how to enable HTTP/2 with Trellis,
-please refer to the [dropwizard documentation](http://www.dropwizard.io/1.2.0/docs/manual/configuration.html#http-2-over-tls).
+please refer to the [dropwizard documentation](http://www.dropwizard.io/1.3.0/docs/manual/configuration.html#http-2-over-tls).
 In particular, an `h2` connector type must be used, typically with a corresponding TLS configuration.
 
 #### HTTP/2 Java Implementation Notes:
