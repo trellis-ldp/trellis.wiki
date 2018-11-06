@@ -89,5 +89,3 @@ DELETE /repository/resource/1 HTTP/1.1
 ```
 
 A resource can be deleted with the HTTP `DELETE` method. It is worth noting that recursive deletes are not supported, and so a `DELETE` operation on a resource that contains child resources will result in the deletion of the target resource but no change to the child resources. This can lead to a disconnected graph of resources, and so a client wishing to avoid this possibility will need to first walk the resource hierarchy before deleting resources. It is also recommended to first manipulate the ACL resources of the resources in the hierarchy, preventing any modification while the `DELETE` is in-flight.
-
-It is also worth noting that a `DELETE` operation does not remove historic versions of a resource.
