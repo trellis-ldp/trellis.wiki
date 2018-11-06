@@ -10,7 +10,25 @@ GET /repository/resource HTTP/1.1
 
 RDF-based resources support content negotiation: representations can be requested in `text/turtle`, `application/n-triples` and `application/ld+json`. In addition, an HTML representation is provided for user convenience.
 
-When Non-RDF (binary) resources are added, a corresponding RDF resource is created. `Link` headers will lead a client to that resource. In general, when an RDF representation is desired, a client should include an `Accept` header in the request:
+When Non-RDF (binary) resources are added, a corresponding RDF resource is created. `Link` headers will lead a client to that resource.
+
+That is, if you create an LDP-NR at `http://www.example.com/binary` and then try to fetch the resource from that URL, you will see a link header for:
+```
+Link: <http://www.example.com/binary?ext=description>; rel="describedby"
+```
+Requesting the URL from that Link header, you get the description. That description contains these headers:
+```
+Link: <http://www.example.com/binary>; rel="describes"
+Link: <http://www.example.com/binary?ext=description>; rel="canonical"
+Link: <http://www.example.com/binary#description>; rel="alternate"
+```
+Note the `rel="alternate"`— an HTTP server will ignore a fragment in a request path, which means that this "alternate" URL is functionally equivalent to the binary's URL when it comes to matching the resource path.
+
+For example, if you request a LDP-NR `http://www.example.com/binary` using an `Accept` header such as `text/turtle`, you'll get the description. You can `PATCH` to that URL with SPARQL Update, though the `Accept-Patch` header is only returned when the description is returned.
+
+The reason for this convolution has to do with RDF contexts: if you `PATCH` to the description with `<>`, we want that to expand to the value of the request URL itself, but we also want the subject of the RDF to be the LDP-NR, and the only way to do that is with this sleight of hand where the request URL context is the same as the LDP-NR while also ensuring that the LDP-NR and its description are available at separate URLs. The `?ext=description` will only ever respond with RDF.
+
+In general, when an RDF representation is desired, a client should include an `Accept` header in the request:
 
 ```http
 Accept: application/ld+json;q=1.0, text/turtle;q=0.5
