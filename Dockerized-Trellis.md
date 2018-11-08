@@ -10,6 +10,10 @@ version: "3"
 services:
   trellis:
     image: trellisldp/trellis-ext-db:0.2.0-SNAPSHOT
+    environment:
+      TRELLIS_DB_USERNAME: changeme
+      TRELLIS_DB_PASSWORD: changeme
+      TRELLIS_DB_URL: jdbc:postgresql://db/db-name
     ports:
       - 80:8080
     depends_on:
