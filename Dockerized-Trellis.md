@@ -9,7 +9,7 @@ Here is a compose stack that configures the Trellis service with PostgreSQL data
 version: "3"
 services:
   trellis:
-    image: trellisldp/trellis-ext-db:0.2.0-SNAPSHOT
+    image: trellisldp/trellis-ext-db:latest
     environment:
       TRELLIS_DB_USERNAME: changeme
       TRELLIS_DB_PASSWORD: changeme
