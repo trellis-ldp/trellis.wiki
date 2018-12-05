@@ -19,6 +19,10 @@ By relying on `replace` for the manipulation of all resources, an implementation
 
 Making this architectural choice is the cornerstone of Trellis' ability to scale horizontally. It also introduces some restrictions on the behaviors a client can expect.
 
+## Consistency
+
+A single HTTP `GET` request from a client will likely be accessing data from multiple sources. Trellis resources should be considered _eventually consistent_ in the sense that, under load, there are no transactional guarantees that a response is consistent with respect to the response headers and body. In other words, the headers of a response may be out of date by the time the body of the resource has been fetched.
+
 ## Recursion
 
 There is no support for recursion in Trellis. In the context of a hierarchical datastore, that means recursive PUT and recursive DELETE are not available. For instance, given an empty Container at the server root, if a client were to create a resource at `/foo/bar/baz`, none of the intermediate containers would be created. If `/foo/bar` is subsequently created as a Container, one would find a `</foo/bar> ldp:contains </foo/bar/baz> .` triple, but a client will need to explicitly create such a container.
