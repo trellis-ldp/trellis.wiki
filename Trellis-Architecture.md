@@ -4,18 +4,18 @@ In this context, the relevant methods in the Trellis API are:
 
 ```java
 /* Try to retrieve a resource */ 
-Optional<Resource> get(IRI);
+CompletableFuture<Resource> get(IRI);
 
 /* Try to retrieve a resource at a particular moment in time (Memento) */
-Optional<Resource> get(IRI, Instant);
+CompletableFuture<Resource> get(IRI, Instant);
 
 /* Update a resource with the provided data */
-Boolean put(IRI, IRI, Dataset);
+CompletableFuture<Void> replace(Metadata, Dataset);
 ```
 
-That is, `get` and `put` are the means by which resources are retrieved and manipulated. The semantics of `get` and `put` are also idempotent and scoped to a single resource. Even the non-idempotent HTTP methods (POST and PATCH) are decomposed in the HTTP layer to the much simpler `put` method of the resource service.
+That is, `get` and `replace` are the means by which resources are retrieved and manipulated. The semantics of `get` and `replace` are also idempotent and scoped to a single resource. Even the non-idempotent HTTP methods (POST and PATCH) are decomposed in the HTTP layer to the much simpler `replace` method of the resource service.
 
-By relying on `put` for the manipulation of all resources, an implementation can treat a resource IRI as an opaque key, independent of any implied hierarchy. This means that, in a distributed context, the data of some resource `/foo` may be stored on one set of servers while `/foo/bar` is stored on an entirely different set of servers. 
+By relying on `replace` for the manipulation of all resources, an implementation can treat a resource IRI as an opaque key, independent of any implied hierarchy. This means that, in a distributed context, the data of some resource `/foo` may be stored on one set of servers while `/foo/bar` is stored on an entirely different set of servers. 
 
 Making this architectural choice is the cornerstone of Trellis' ability to scale horizontally. It also introduces some restrictions on the behaviors a client can expect.
 
