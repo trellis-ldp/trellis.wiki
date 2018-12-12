@@ -1,4 +1,4 @@
-There are three types of Authentication currently supported in Trellis: Anonymous Auth, Basic Auth and Token-based Auth. Any combination of these authentication types is possible, including enabling all or none of them.
+There are two types of Authentication currently supported in Trellis: Basic Auth and Token-based Auth. One may enable one, both or neither in the server configuration.
 
 ## JWT Authentication
 
@@ -33,10 +33,6 @@ The token consists of three Base64-encoded elements, each separated by a period 
 
 JWT authentication is configured in Trellis by defining a key and identifying whether that key has already been base64 encoded.
 
-## Anonymous Authentication
-
-This is a mechanism for allowing anonymous users to interact with Trellis. Assuming that no `Authorization` header is sent in a request, the effective user will be `http://www.trellisldp.org/ns/trellis#AnonymousAgent`. If WebAC authorization is enabled, then one's ability to read from or write to the server will be dependent on the resource's WebAC configuration.
-
 ## Basic Authentication
 
 This is a mechanism by which users login with a username and password. This means that the Trellis system will need to manage these usernames and passwords (**Note**: it is recommended that this mechanism be reserved for a small number of (possibly) administrative users if it is enabled at all). Basic Authentication relies on an `Authorization` header that includes a Base64-encoded `username:password` string. When used over simple HTTP, this is an inherently insecure authentication mechanism.
@@ -46,3 +42,7 @@ The users file that is consulted when a client logs in takes the following form:
     username : password : webid
 
 where each field is separated by a colon (`:`). The WebID should be a URL, uniquely identifying the user.
+
+## Anonymous Authentication
+
+Anonymous users may also interact with Trellis. Assuming that no `Authorization` header is sent in a request, the effective user will be `http://www.trellisldp.org/ns/trellis#AnonymousAgent`. If WebAC authorization is enabled, then one's ability to read from or write to the server will be dependent on the resource's WebAC configuration.
