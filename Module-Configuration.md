@@ -17,6 +17,7 @@ The configuration keys for each module are described here:
 * `trellis.http.cache.nocache` - Whether to disable cache handling
 * `trellis.http.websubhub` - A websubhub URL
 * `trellis.http.memento.headerdates` - Whether to include Memento date headers
+* `trellis.http.precondition.required` - Whether to require preconditions for PUT
 * `trellis.http.weak.etag` - Whether to use weak ETags in RDF responses
 
 ### Authentication
