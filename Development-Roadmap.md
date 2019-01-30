@@ -11,7 +11,7 @@ The target completion timeframe for this is Winter 2019
   * JavaScript [front-end application](https://github.com/trellis-ldp/trellis-ui) based on an RDFJS implementation such as [N3.js](https://github.com/rdfjs/N3.js)
   * Additional persistence layers (e.g. [JDBC](https://github.com/trellis-ldp/trellis-ext-db), [Cassandra](https://github.com/trellis-ldp/trellis-cassandra))
   * Camel-based [async processing routes](https://github.com/trellis-ldp/camel-ldp-recipes) (e.g. elasticsearch, external triplestore)
-  * AWS-based deployment options
+  * AWS-based [deployment options](https://github.com/trellis-ldp/trellis-ext-aws)
   * Docker support
   * Code builds and runs on Java 11
 
