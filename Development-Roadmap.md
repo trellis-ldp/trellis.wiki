@@ -27,17 +27,19 @@
   * OSGi deployment options
   * Code builds and runs on Java 10
   
-## Summer 2018
+## Winter 2019
 
 **Status**: in progress
 
   * JavaScript [front-end application](https://github.com/trellis-ldp/trellis-ui) based on an RDFJS implementation such as [N3.js](https://github.com/rdfjs/N3.js)
-  * Alternate backend support (e.g. [JDBC](https://github.com/trellis-ldp/trellis-ext-db), Cassandra)
+  * Additional persistence layers (e.g. [JDBC](https://github.com/trellis-ldp/trellis-ext-db), [Cassandra](https://github.com/trellis-ldp/trellis-cassandra))
   * Camel-based [async processing routes](https://github.com/trellis-ldp/camel-ldp-recipes) (e.g. elasticsearch, external triplestore)
+  * AWS-based deployment options
+  * Docker support
   * Code builds and runs on Java 11
 
 
-## Fall 2018
+## Spring 2019
 
-  * Serverless deployment support (e.g. via AWS Kinesis/Dynamo/S3)
+  * Microprofile deployment
   * Websocket-based notifications as per the [SOLID specification](https://github.com/solid/solid-spec/blob/master/api-websockets.md)
