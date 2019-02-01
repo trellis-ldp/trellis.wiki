@@ -89,17 +89,15 @@ auth:
 | webac / enabled | true | Whether WebAC authorization is enabled |
 | webac / cacheSize | 1000 | The number of entries stored in an auth cache |
 | webac / cacheExpireSeconds | 600 | The number of seconds to keep cached auth queries |
-| anon / enabled | false | Whether anonymous authentication is enabled _(removed in 0.8)_ |
 | jwt / enabled | true | Whether jwt authentication is enabled |
-| jwt / base64Encoded | false | Whether the key is base64 encoded _(removed in 0.8)_ |
 | jwt / key | (none) | The signing key for JWT tokens |
-| jwt / keyStore | (none) | A file path for a local keystore _(added in 0.8)_ |
-| jwt / keyStorePassword | (none) | A password for the local keystore _(added in 0.8)_ |
-| jwt / keyIds | (none) | A list of acceptable key IDs _(added in 0.8)_ |
-| jwt / jwks | (none) | The URL for a JWKS document _(added in 0.8)_ |
+| jwt / keyStore | (none) | A file path for a local keystore |
+| jwt / keyStorePassword | (none) | A password for the local keystore |
+| jwt / keyIds | (none) | A list of acceptable key IDs |
+| jwt / jwks | (none) | The URL for a JWKS document |
 | basic / enabled | true | Whether basic authentication is enabled |
 | basic / usersFile | (none) | The path to a file where user credentials are stored |
-| realm | trellis | The authentication realm _(added in 0.8)_ |
+| realm | trellis | The authentication realm |
 
 ```yaml
 cors:
