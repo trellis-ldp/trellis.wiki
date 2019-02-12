@@ -2,7 +2,6 @@ Trellis is built entirely on a collection of existing Web standards. This leads 
 
 The Web standards implemented by Trellis include:
 
-  * [RFC 3230](https://tools.ietf.org/html/rfc3230) (Instance Digests in HTTP)
   * [RFC 7089](https://tools.ietf.org/html/rfc7089) (HTTP Framework for Time-Based Access to Resource States
   * [RFC 7519](https://tools.ietf.org/html/rfc7519) (JSON Web Tokens)
   * [SOLID WebAC](https://github.com/solid/solid-spec#authorization-and-access-control) (Authorization and Access Control)
