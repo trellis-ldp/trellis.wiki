@@ -3,6 +3,7 @@
 The target completion timeframe for this is Summer 2019
 
   * [Microprofile](https://microprofile.io/) deployment
+  * WebDAV API component
   * Websocket-based notifications as per the [SOLID specification](https://github.com/solid/solid-spec/blob/master/api-websockets.md)
 
 ## Completed Development
