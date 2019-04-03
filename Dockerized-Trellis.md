@@ -21,7 +21,7 @@ services:
     volumes:
       - /local/trellis/data:/opt/trellis/data
       - /local/trellis/log:/opt/trellis/log
-      - /local/trellis/etc:/opt/trellis/etc
+      # - /local/trellis/etc:/opt/trellis/etc
   db:
     image: postgres
     environment:
