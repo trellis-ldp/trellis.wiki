@@ -4,13 +4,16 @@ In this context, the relevant methods in the Trellis API are:
 
 ```java
 /* Try to retrieve a resource */ 
-CompletableFuture<Resource> get(IRI);
+CompletionStage<Resource> get(IRI);
 
 /* Try to retrieve a resource at a particular moment in time (Memento) */
-CompletableFuture<Resource> get(IRI, Instant);
+CompletionStage<Resource> get(IRI, Instant);
 
 /* Update a resource with the provided data */
-CompletableFuture<Void> replace(Metadata, Dataset);
+CompletionStage<Void> replace(Metadata, Dataset);
+
+/* Delete a resource */
+CompletionStage<Void> delete(Metadata);
 ```
 
 That is, `get` and `replace` are the means by which resources are retrieved and manipulated. The semantics of `get` and `replace` are also idempotent and scoped to a single resource. Even the non-idempotent HTTP methods (POST and PATCH) are decomposed in the HTTP layer to the much simpler `replace` method of the resource service.
