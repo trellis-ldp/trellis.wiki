@@ -3,11 +3,8 @@ The Trellis API unites the concepts of a Key-Value store and the interaction mod
 In this context, the relevant methods in the Trellis API are:
 
 ```java
-/* Try to retrieve a resource */ 
+/* Retrieve a resource */ 
 CompletionStage<Resource> get(IRI);
-
-/* Try to retrieve a resource at a particular moment in time (Memento) */
-CompletionStage<Resource> get(IRI, Instant);
 
 /* Update a resource with the provided data */
 CompletionStage<Void> replace(Metadata, Dataset);
