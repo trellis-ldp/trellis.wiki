@@ -13,7 +13,7 @@ For developers extending Trellis, all Java components are available on Maven Cen
     <dependency>
         <groupId>org.trellisldp</groupId>
         <artifactId>trellis-api</artifactId>
-        <version>0.7.3</version>
+        <version>0.8.3</version>
     </dependency>
 
 ## Core Features
