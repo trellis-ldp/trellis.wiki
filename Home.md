@@ -6,7 +6,7 @@ The [architecture](https://github.com/trellis-ldp/trellis/wiki/Trellis-Architect
 
 [Downloads](https://www.trellisldp.org/download.html) and [installation instructions](https://www.trellisldp.org/download.html) are available at the project website. This is the best and easiest way to install Trellis on a linux platform. When installing Trellis on other platforms, please refer to the [Manual Installation](https://github.com/trellis-ldp/trellis/wiki/Manual-Installation) page.
 
-The Trellis project has also started publishing [Docker containers](https://github.com/trellis-ldp/trellis/wiki/Dockerized-Trellis) on Docker Hub for both the RDBMS- and Triplestore-based servers. These containers follow the tip of development, currently at 0.8.0-SNAPSHOT. Beginning with the 0.8 release, stable containers that track the released versions of Trellis will also be published.
+The Trellis project has also started publishing [Docker containers](https://github.com/trellis-ldp/trellis/wiki/Dockerized-Trellis) on Docker Hub for both the RDBMS- and Triplestore-based servers. These containers follow the tip of development, currently at 0.9.0-SNAPSHOT. Beginning with the 0.8 release, stable containers that track the released versions of Trellis will also be published.
 
 For developers extending Trellis, all Java components are available on Maven Central. They can be included in a Maven project with these coordinates:
 
