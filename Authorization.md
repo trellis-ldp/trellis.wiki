@@ -8,13 +8,12 @@ The first requirement of WebAC is that agents be represented as IRIs, specifical
 
 ## WebAC Authorization resources
 
-Each Trellis resource has its own `acl` resource. For a resource at `https://example.org/repository/resource`, that resource would be `https://example.org/repository/resource?ext=acl`, though clients should use the typical LDP discovery mechanism by following link headers:
+Each Trellis resource has its own `acl` resource. Clients should use the typical LDP discovery mechanism by following link headers to find it:
 
 ```http
 Link: <https://example.org/repository/resource?ext=acl>; rel="acl"
 ```
-
-This resource may or may not exist. If it doesn't exist, the WebAC enforcement algorithm will look for an ACL resource in some parent resource until it reaches a partition's root resource.
+For a resource at `https://example.org/repository/resource`, that resource would be `https://example.org/repository/resource?ext=acl`. This resource may or may not exist. If it doesn't exist, the WebAC enforcement algorithm will look for an ACL resource in some parent resource until it reaches a partition's root resource.
 
 When WebAC is in effect, that `?ext=acl` resource can only be accessed or modified if the given user agent has the `acl:Control` privilege on the resource. If so, an `acl:Authorization` statement can be added to the resource:
 
