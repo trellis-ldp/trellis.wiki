@@ -1,6 +1,6 @@
 ## Configuring Trellis Applications
 
-The web application wrapper (Dropwizard.io) makes many [configuration options](http://www.dropwizard.io/1.3.0/docs/manual/configuration.html)
+The web application wrapper (Dropwizard.io) makes many [configuration options](https://www.dropwizard.io/en/stable/manual/configuration.html)
 available. Any of the configuration options defined by Dropwizard can be part of your application's configuration file.
 
 The application configuration can typically be found at `/opt/trellis/etc/config.yml`, though if Trellis is installed manually, it may be in a different location.
@@ -25,7 +25,7 @@ database:
 
 | Name | Default | Description |
 | ---- | ------- | ----------- |
-| database | (none) | **Database App only**: for details on configuring a database connection, please refer to the [Dropwizard manual](https://www.dropwizard.io/1.3.0/docs/manual/configuration.html#database). |
+| database | (none) | **Database App only**: for details on configuring a database connection, please refer to the [Dropwizard manual](https://www.dropwizard.io/en/stable/manual/configuration.html#database). |
 
 ```yaml
 binaries: /path/to/binaries
@@ -186,7 +186,7 @@ assets:
 ## HTTP/2
 
 Trellis supports the [HTTP/2 protocol](https://http2.github.io/faq/). For more information about how to enable HTTP/2 with Trellis,
-please refer to the [dropwizard documentation](http://www.dropwizard.io/1.3.0/docs/manual/configuration.html#http-2-over-tls).
+please refer to the [dropwizard documentation](https://www.dropwizard.io/en/stable/manual/configuration.html#http-2-over-tls).
 In particular, an `h2` connector type must be used, typically with a corresponding TLS configuration.
 
 #### HTTP/2 Java Implementation Notes:
@@ -208,4 +208,4 @@ compile("org.eclipse.jetty:jetty-alpn-java-server:$jettyAlpnServerVersion")
 ## Metrics reporting
 
 Application metrics can be configured by defining a frequency and a reporter. For more information about configuring these
-reports, please refer to the [dropwizard metrics configuration reference](http://www.dropwizard.io/1.0.5/docs/manual/configuration.html#metrics).
+reports, please refer to the [dropwizard metrics configuration reference](https://www.dropwizard.io/en/stable/manual/configuration.html#metrics).
