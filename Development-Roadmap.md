@@ -1,14 +1,16 @@
 ## Current Development priorities
 
-The target completion timeframe for this is Summer 2019
+  * Formalization of API as part of a 1.0 release
 
-  * [Microprofile](https://microprofile.io/) deployment
-  * WebDAV API component
-  * Websocket-based notifications as per the [SOLID specification](https://github.com/solid/solid-spec/blob/master/api-websockets.md)
 
 ## Completed Development
 
-### Winter 2019
+### Late 2019
+
+  * [Microprofile](https://microprofile.io/) deployment, supporting Quarkus and OpenLiberty
+  * WebDAV API component
+
+### Early 2019
 
   * Trellis API version [0.8 release](https://github.com/trellis-ldp/trellis/releases/tag/trellis-0.8.0)
   * JavaScript [front-end application](https://github.com/trellis-ldp/trellis-ui) based on an RDFJS implementation such as [N3.js](https://github.com/rdfjs/N3.js)
@@ -18,7 +20,7 @@ The target completion timeframe for this is Summer 2019
   * [Docker support](https://hub.docker.com/u/trellisldp/)
   * Code builds and runs on Java 11
 
-### Summer 2018
+### Mid 2018
 
   * [Reference implementation](https://github.com/trellis-ldp/trellis/releases/tag/trellis-0.7.0) (based on Triplestore/local dataset)
   * Enterprise deployment support
@@ -26,13 +28,13 @@ The target completion timeframe for this is Summer 2019
   * Code builds and runs on Java 10
   
 
-### Winter 2018
+### Early 2018
 
   * [Trellis Application/0.3](https://github.com/trellis-ldp/trellis-rosid/releases/tag/trellis-rosid-0.3.0)
   * Camel-based integration support
   * Document HTTP/2 support
 
-### Fall 2017
+### Late 2017
 
   * [Initial Release](https://github.com/trellis-ldp/trellis-app/releases/tag/trellis-app-0.1.0), [Async processor](https://github.com/trellis-ldp/trellis-rosid-file-streaming/releases/tag/trellis-rosid-file-streaming-0.1.0))
   * Conformance with the [W3C Linked Data Platform](https://www.w3.org/TR/ldp/)
