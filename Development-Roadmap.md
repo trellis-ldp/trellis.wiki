@@ -5,6 +5,10 @@
 
 ## Completed Development
 
+### Early 2020
+
+  * JDBC persistence layer brought into trellis core project
+
 ### Late 2019
 
   * [Microprofile](https://microprofile.io/) deployment, supporting Quarkus and OpenLiberty
@@ -13,7 +17,6 @@
 ### Early 2019
 
   * Trellis API version [0.8 release](https://github.com/trellis-ldp/trellis/releases/tag/trellis-0.8.0)
-  * JavaScript [front-end application](https://github.com/trellis-ldp/trellis-ui) based on an RDFJS implementation such as [N3.js](https://github.com/rdfjs/N3.js)
   * Additional persistence layers (e.g. [JDBC](https://github.com/trellis-ldp/trellis-ext-db), [Cassandra](https://github.com/trellis-ldp/trellis-cassandra))
   * Camel-based [async processing routes](https://github.com/trellis-ldp/camel-ldp-recipes) (e.g. elasticsearch, external triplestore)
   * AWS-based [deployment options](https://github.com/trellis-ldp/trellis-ext-aws)
