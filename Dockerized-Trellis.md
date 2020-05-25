@@ -1,4 +1,4 @@
-Docker containers for Trellis are published on [Docker Hub](https://hub.docker.com/u/trellisldp). Beginning with the 0.8.0-SNAPSHOT version, containers for the [Triplestore](https://hub.docker.com/r/trellisldp/trellis/) and [RDBMS](https://hub.docker.com/r/trellisldp/trellis-ext-db/) Trellis servers are published with every commit to `master`. Docker containers will also be available for stable releases starting with Trellis 0.8.
+Docker containers for Trellis are published on [Docker Hub](https://hub.docker.com/u/trellisldp). Stable containers are published with each release, and development versions are published with each commit to `master`.
 
 # Docker Compose and Swarm Mode
 
@@ -9,7 +9,7 @@ Here is a compose stack that configures the Trellis service with PostgreSQL data
 version: "3"
 services:
   trellis:
-    image: trellisldp/trellis-ext-db:latest
+    image: trellisldp/trellis:latest
     environment:
       TRELLIS_DB_USERNAME: changeme
       TRELLIS_DB_PASSWORD: changeme
