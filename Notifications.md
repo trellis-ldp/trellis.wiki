@@ -49,4 +49,4 @@ Finally, this is an example of a delete event:
 
 ## Using Apache Camel
 
-The [Apache Camel](http://camel.apache.org) project makes writing and managing asynchronous external integrations considerably easier. The [camel-ldp](https://github.com/trellis-ldp/camel-ldp) project provides a collection of processors to make the existing `camel-http4` component easy to use with LDP servers.
+The [Apache Camel](http://camel.apache.org) project makes writing and managing asynchronous external integrations considerably easier. The [camel-ldp](https://github.com/trellis-ldp/camel-ldp) project provides a collection of processors to make the existing `camel-http` component easy to use with LDP servers.
