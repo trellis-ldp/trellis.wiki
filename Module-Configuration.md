@@ -1,29 +1,22 @@
-Trellis consists of various modules that are assembled into a single application. Many of these modules can be configured at runtime with [Apache Tamaya](https://tamaya.apache.org); this is especially useful for injection frameworks such as CDI.
+Trellis consists of various modules that are assembled into a single application. Many of these modules can be configured at runtime with environment variables or system properties.
 
 The configuration keys for each module are described here:
 
 ### HTTP
 
-* `trellis.http.baseUrl` - A base URL
-* `trellis.http.agent.adminusers` - Users who should be considered admins
-* `trellis.http.cors.alloworigin` - Allowed Origin names (default is `*`)
-* `trellis.http.cors.allowmethods` - Allowed CORS methods
-* `trellis.http.cors.allowheaders` - Allowed CORS headers
-* `trellis.http.cors.exposeheaders` - Exposed CORS headers
-* `trellis.http.cors.allowcredentials` - Whether to allow CORS credentials
-* `trellis.http.cors.maxage` - The CORS max-age value
-* `trellis.http.cache.maxage` - The max-age for HTTP cache headers
-* `trellis.http.cache.revalidate` - Whether cached response must be revalidated
-* `trellis.http.cache.nocache` - Whether to disable cache handling
-* `trellis.http.websubhub` - A websubhub URL
-* `trellis.http.memento.headerdates` - Whether to include Memento date headers
-* `trellis.http.precondition.required` - Whether to require preconditions on PUT
-* `trellis.http.weak.etag` - Whether to use weak ETags in RDF responses
+* `trellis.http.base-url` - A base URL
+* `trellis.http.cache-max-age` - The max-age for HTTP cache headers
+* `trellis.http.cache-revalidate` - Whether cached response must be revalidated
+* `trellis.http.cache-nocache` - Whether to disable cache handling
+* `trellis.http.web-sub-hub` - A websubhub URL
+* `trellis.http.memento-header-dates` - Whether to include Memento date headers
+* `trellis.http.precondition-required` - Whether to require preconditions on PUT
+* `trellis.http.weak-etag` - Whether to use weak ETags in RDF responses
 
 ### Authentication
 
+* `trellis.auth.admin-users` - Users who should be considered admins
 * `trellis.auth.realm` - The authentication realm to use (default=`trellis`)
-* `trellis.auth.challenges` - The challenges to use, separated by comma (e.g. `Basic,Bearer`)
 
 #### Basic authentication
 
@@ -31,27 +24,28 @@ The configuration keys for each module are described here:
 
 #### OAuth authentication
 
-* `trellis.auth.oauth.keystore.path` - The path to a Java Keystore
-* `trellis.auth.oauth.keystore.credentials` - The credentials for a Java Keystore
-* `trellis.auth.oauth.keystore.ids` - A whitelist of IDs for the Java Keystore
-* `trellis.auth.oauth.sharedsecret` - A shared secret, when using HMAC signatures
-* `trellis.auth.oauth.jwk` - A URL for an external JWK document
+* `trellis.oauth.keystore.path` - The path to a Java Keystore
+* `trellis.oauth.keystore.credentials` - The credentials for a Java Keystore
+* `trellis.oauth.keystore.ids` - A whitelist of IDs for the Java Keystore
+* `trellis.oauth.sharedsecret` - A shared secret, when using HMAC signatures
+* `trellis.oauth.jwk` - A URL for an external JWK document
 
 ### WebACL
 
-* `trellis.webac.membership.check` - Whether to enforce WebAC on membership resources
+* `trellis.webac.challenges` - The challenges to use, separated by comma (e.g. `Basic,Bearer`)
+* `trellis.webac.membership-check` - Whether to enforce WebAC on membership resources
 
 ### File-based binary and memento storage
 
-* `trellis.file.binary.basepath` - The base file path for the binary resources
-* `trellis.file.binary.hierarchy` - The levels of hierarchy for storing binaries
-* `trellis.file.binary.length` - The length of each hierarchy level (usually `2` or `3`)
-* `trellis.file.memento.basepath` - The base file path for the memento resources
+* `trellis.file.binary-path` - The base file path for the binary resources
+* `trellis.file.binary-hierarchy` - The levels of hierarchy for storing binaries
+* `trellis.file.binary-length` - The length of each hierarchy level (usually `2` or `3`)
+* `trellis.file.memento-path` - The base file path for the memento resources
 
 ### RDF I/O processing
 
-* `trellis.io.jsonld.profiles` - A whitelist of JSON-LD profiles
-* `trellis.io.jsonld.domains` - A whitelist of JSON-LD domain names
+* `trellis.io.jsonld-profiles` - A whitelist of JSON-LD profiles
+* `trellis.io.jsonld-domains` - A whitelist of JSON-LD domain names
 
 ### Namespace processing
 
@@ -68,8 +62,8 @@ The configuration keys for each module are described here:
 
 #### AMQP
 
-* `trellis.amqp.exchangename` - The AMQP exchange name
-* `trellis.amqp.routingkey` - The AMQP routing key
+* `trellis.amqp.exchange-name` - The AMQP exchange name
+* `trellis.amqp.routing-key` - The AMQP routing key
 * `trellis.amqp.mandatory` - The AMQP mandatory property
 * `trellis.amqp.immediate` - The AMQP immediate property
 
@@ -85,10 +79,4 @@ The configuration keys for each module are described here:
 
 #### Dropwizard application wrapper
 
-* `trellis.app.initialize.root` - Whether to initialize the root resource
-
-#### Webapp
-
-* `trellis.webapp.cache.enabled` - Whether HTTP cache headers should be enabled
-* `trellis.webapp.cors.enabled` - Whether HTTP CORS headers should be enabled
-* `trellis.webapp.rdf.location` - The location of the RDF persistence store
+* `trellis.dropwizard.initialize-root` - Whether to initialize the root resource
