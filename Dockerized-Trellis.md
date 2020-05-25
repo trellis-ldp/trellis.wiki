@@ -1,4 +1,4 @@
-Docker containers for Trellis are published on [Docker Hub](https://hub.docker.com/u/trellisldp). Stable containers are published with each release, and development versions are published with each commit to `master`.
+Docker containers for Trellis are published on [Docker Hub](https://hub.docker.com/u/trellisldp). Stable containers are published with each release while development versions are published with each commit to `master`.
 
 # Docker Compose and Swarm Mode
 
