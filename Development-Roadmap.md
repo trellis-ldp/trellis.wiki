@@ -23,7 +23,7 @@
   * [Docker support](https://hub.docker.com/u/trellisldp/)
   * Code builds and runs on Java 11
 
-### Mid 2018
+### Late 2018
 
   * [Reference implementation](https://github.com/trellis-ldp/trellis/releases/tag/trellis-0.7.0) (based on Triplestore/local dataset)
   * Enterprise deployment support
