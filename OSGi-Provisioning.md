@@ -11,6 +11,6 @@ feature:install commons-rdf-jena
 Now, the desired Trellis features can be installed, as desired.
 
 ```
-feature:install trellis-api trellis-http trellis-audit trellis-constraint-rules
+feature:install trellis-api trellis-http trellis-constraint
 ```
 
