@@ -68,13 +68,11 @@ The configuration keys for each module are described here:
 
 ### RDF I/O processing
 
+### RDF generation
+
 * `trellis.io.jsonld-profiles` - A whitelist of JSON-LD profiles
 * `trellis.io.jsonld-domains` - A whitelist of JSON-LD domain names
 * `trellis.io.relative-iris` - Whether to use relative IRIs in responses
-
-### Namespace processing
-
-* `trellis.namespace.mapping` - A key-value mapping for namespaces (e.g. `dc11=http://purl.org/dc/elements/1.1/, dc=http://purl.org/dc/terms/`)
 
 ### RDFa/HTML generation
 
@@ -82,6 +80,10 @@ The configuration keys for each module are described here:
 * `trellis.rdfa.css` - CSS URL(s) to use with RDFa
 * `trellis.rdfa.icon` - an icon URL to use with RDFa
 * `trellis.rdfa.js` - JS URL(s) to use with RDFa
+
+### Namespace processing
+
+* `trellis.namespace.mapping` - A key-value mapping for namespaces (e.g. `dc11=http://purl.org/dc/elements/1.1/, dc=http://purl.org/dc/terms/`)
 
 ### Notifications
 
