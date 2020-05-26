@@ -11,7 +11,7 @@ For example, a modification event might look like this:
   "type": ["Update" , "http://www.w3.org/ns/prov#Activity"],
   "actor": ["https://people.apache.org/~acoburn"],
   "object": {
-    "id": "http://localhost:8080/repository",
+    "id": "http://localhost:8080/container/",
     "type": ["http://www.w3.org/ns/ldp#Container"]
   }
 }
@@ -26,7 +26,7 @@ And a creation event might look like this:
   "type": ["Create", "http://www.w3.org/ns/prov#Activity"],
   "actor": ["http://www.trellisldp.org/ns/trellis#AnonymousAgent"],
   "object": {
-    "id": "http://localhost:8080/repository/a290e05a-c09e-4f10-bd0b-3dbcba425e77",
+    "id": "http://localhost:8080/container/a290e05a-c09e-4f10-bd0b-3dbcba425e77",
     "type": ["http://www.w3.org/ns/ldp#RDFSource"]
   }
 }
@@ -41,7 +41,7 @@ Finally, this is an example of a delete event:
   "type": ["Delete","http://www.w3.org/ns/prov#Activity"],
   "actor":["http://www.trellisldp.org/ns/trellis#AdministratorAgent"],
   "object": {
-    "id": "http://localhost:8080/repository/ef29cb34-f112-433b-b944-9eaab268ebac",
+    "id": "http://localhost:8080/container/ef29cb34-f112-433b-b944-9eaab268ebac",
     "type": ["http://www.w3.org/ns/ldp#NonRDFSource"]
   }
 }
