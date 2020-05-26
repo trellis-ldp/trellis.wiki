@@ -1,6 +1,6 @@
 Trellis keeps track of every change made to a resource. It stores this efficiently by modeling a resource as a stream of changes over time, meaning that the state of a resource at any arbitrary point in time can be retrieved. This is done by following the [Memento](https://tools.ietf.org/html/rfc7089) interaction pattern for accessing resource versions.
 
-For instance, given a resource at `https://example.org/repository/resource`, a client can begin a datetime negotiation by adding the header `Accept-Datetime` to its request.
+For instance, given a resource at `https://example.org/container/resource`, a client can begin a datetime negotiation by adding the header `Accept-Datetime` to its request.
 
 ```http
 Accept-Datetime: Mon, 30 Oct 2017 20:15:00 GMT
@@ -8,7 +8,7 @@ Accept-Datetime: Mon, 30 Oct 2017 20:15:00 GMT
 
 For those familiar with the Memento standard, each resource serves as its own `timegate`. (A TimeGate is a special resource type that allows datetime negotiation via the `Accept-Datetime` header).
 
-The response will be a redirect to a particular Memento (i.e. version) such as `https://example.org/repository/resource?version=1508889600734`
+The response will be a redirect to a particular Memento (i.e. version) such as `https://example.org/container/resource?version=1508889600734`
 
 The value of the `version` parameter is just a UNIX timestamp with millisecond precision. Provided that the timestamp is a valid value, it will be used to generate the resource representation. That resource will advertise the fact that it is a Memento with a `Memento-Datetime` header:
 
