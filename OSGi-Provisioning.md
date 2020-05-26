@@ -8,7 +8,7 @@ feature:repo-add mvn:org.trellisldp/trellis-karaf/RELEASE/xml/features
 feature:install commons-rdf-jena
 ```
 
-Now, the desired Trellis features can be installed, as desired.
+Now, the desired Trellis features can be installed:
 
 ```
 feature:install trellis-api trellis-http trellis-constraint
