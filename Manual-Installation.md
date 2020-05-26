@@ -1,5 +1,5 @@
 
-The easiest way to install Trellis is to use the pre-built installers described on the [project download page](https://www.trellisldp.org/download.html).
+The easiest way to install Trellis is to use one of the [pre-built Docker containers](https://hub.docker.com/u/trellisldp).
 
 This page outlines the steps for installing Trellis manually.
 
