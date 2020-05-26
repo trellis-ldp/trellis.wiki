@@ -28,11 +28,11 @@ When WebAC is in effect, that `?ext=acl` resource can only be accessed or modifi
 
 <#authorization> a acl:Authorization ;
     acl:mode acl:Read, acl:Write ;
-    acl:accessTo <https://example.org/repository/resource> ;
+    acl:accessTo <https://example.org/container/resource> ;
     acl:agent <https://example.org/users/1>, <https://example.org/users/2> .
 ```
 
-This will give `https://example.org/users/1` and `https://example.org/users/2` read and write access to the resource at `https://example.org/repository/resource`. Those users, however, will not be able to modify the ACL resource itself, since they lack the `acl:Control` mode.
+This will give `https://example.org/users/1` and `https://example.org/users/2` read and write access to the resource at `https://example.org/container/resource`. Those users, however, will not be able to modify the ACL resource itself, since they lack the `acl:Control` mode.
 
 The other possible acl mode is `acl:Append`, which is somewhat like `acl:Write` except that, in the case of Trellis, it only allows the addition of Containment or Membership triples to that resource. For instance, it would allow a user to `POST` to a container but not modify the user-managed properties of that container or delete other child resources.
 
@@ -47,7 +47,7 @@ It is possible to make a resource publicly accessible by adding the triple `<> a
 <#authorization> a acl:Authorization;
     acl:agentClass foaf:Agent;  # everyone
     acl:mode acl:Read;  # has Read-only access
-    acl:accessTo <https://example.org/repository/resource> . # the resource
+    acl:accessTo <https://example.org/container/resource> . # the resource
 ```
 
 ## Default Authorization statement
