@@ -51,23 +51,23 @@ Using `POST`:
 When a client creates a resource, it is recommended that the request include a `Link` header defining the LDP resource type to be created along with the `Content-Type` of the request:
 
 ```http
-POST /repository/container HTTP/1.1
+POST /container/ HTTP/1.1
 Link: <http://www.w3.org/ns/ldp#RDFSource>; rel="type"
 Content-Type: application/ld+json
-Slug: child
+Slug: resource
 ```
 
 In the absence of a `Link` header, Trellis will guess the LDP resource type based on the Content-Type and/or request body. The default type for RDF-based resources is `LDP-RS`. The `Slug` header provides a client-supplied hint for the new resource. That value may not contain slashes or other invalid characters. In the absence of a `Slug` header, a unique identifier will be generated automatically. The response will include a `Location` header with the URL of the new resource along with the LDP type of the resource:
 
 ```http
-Location: https://example.org/repository/container/child
+Location: https://example.org/container/resource
 Link: <http://www.w3.org/ns/ldp#RDFSource>; rel="type"
 ```
 
 Using `PUT`:
 
 ```http
-POST /repository/container/child HTTP/1.1
+POST /container/resource HTTP/1.1
 Link: <http://www.w3.org/ns/ldp#RDFSource>; rel="type"
 Content-Type: application/ld+json
 ```
@@ -80,7 +80,7 @@ It is also possible to create resources with `PUT`. Doing so, however, may lead 
 Using `PATCH`:
 
 ```http
-PATCH /repository/resource/1 HTTP/1.1
+PATCH /container/resource-1 HTTP/1.1
 Content-Type: application/sparql-update
 If-Match: "aeb02953618b318fde4a1b162f138b77b981c71c"
 ```
@@ -90,7 +90,7 @@ RDF resources can be modified in-place with the HTTP `PATCH` method. Trellis sup
 Using `PUT`:
 
 ```http
-PUT /repository/resource/1 HTTP/1.1
+PUT /container/resource-1 HTTP/1.1
 Content-Type: application/ld+json
 If-Match: "aeb02953618b318fde4a1b162f138b77b981c71c"
 ```
@@ -103,7 +103,7 @@ It is possible to modify the LDP Resource type with `PUT` so long as the new typ
 ## Deleting resources
 
 ```http
-DELETE /repository/resource/1 HTTP/1.1
+DELETE /container/resource-1 HTTP/1.1
 ```
 
 A resource can be deleted with the HTTP `DELETE` method. It is worth noting that recursive deletes are not supported, and so a `DELETE` operation on a resource that contains child resources will result in the deletion of the target resource but no change to the child resources. This can lead to a disconnected graph of resources, and so a client wishing to avoid this possibility will need to first walk the resource hierarchy before deleting resources. It is also recommended to first manipulate the ACL resources of the resources in the hierarchy, preventing any modification while the `DELETE` is in-flight.
