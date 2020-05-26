@@ -2,11 +2,11 @@ Trellis is a modular [LDP server](https://www.w3.org/TR/ldp/) that emphasizes bo
 
 The [architecture](https://github.com/trellis-ldp/trellis/wiki/Trellis-Architecture) of Trellis supports scaling out a system horizontally, both to support large quantities of data, data redundancy and high server loads. Plans for new features are described in the [Development Roadmap](https://github.com/trellis-ldp/trellis/wiki/Development-Roadmap).
 
-## Downloads
+## Installation
 
-[Downloads](https://www.trellisldp.org/download.html) and [installation instructions](https://www.trellisldp.org/download.html) are available at the project website. This is the best and easiest way to install Trellis on a linux platform. When installing Trellis on other platforms, please refer to the [Manual Installation](https://github.com/trellis-ldp/trellis/wiki/Manual-Installation) page.
+The easiest way to install and run Trellis is to use Docker. All released artifacts are published on [Docker hub](https://hub.docker.com/u/trellisldp).
 
-The Trellis project has also started publishing [Docker containers](https://github.com/trellis-ldp/trellis/wiki/Dockerized-Trellis) on Docker Hub for both the RDBMS- and Triplestore-based servers. These containers follow the tip of development. Beginning with the 0.8 release, stable containers that track the released versions of Trellis are published.
+It is also possible to [install Trellis manually](https://github.com/trellis-ldp/trellis/wiki/Manual-Installation). For that, [downloads](https://www.trellisldp.org/download.html) and [installation instructions](https://www.trellisldp.org/download.html) are available at the project website.
 
 For developers extending Trellis, all Java components are available on Maven Central. They can be included in a Maven project with these coordinates:
 
@@ -22,13 +22,11 @@ For developers extending Trellis, all Java components are available on Maven Cen
 
 An HTTP client is also able to retrieve the historical state of a resource at any arbitrary point in time. This is done by following the interaction models of the [Memento specification](https://tools.ietf.org/html/rfc7089). For more information and examples of how a client interacts with versions of a resource, please refer to the [resource versioning document](https://github.com/trellis-ldp/trellis/wiki/Resource-Versioning).
 
-In addition to accessing historical versions of a resource, it is also useful to understand who made what change at what point in time. This information is made available to HTTP clients with a [provenance (audit) feature](https://github.com/trellis-ldp/trellis/wiki/Resource-Provenance--(Audit)) that is part of every Trellis resource.
-
-For content that is stored for years or decades, it is often important to be able to verify that the stored bits have not been changed or tampered with. Trellis provides a mechanism that can be used to [validate the content of binaries](https://github.com/trellis-ldp/trellis/wiki/Resource-Validation-(Fixity)).
+In addition to accessing historical versions of a resource, it is also useful to understand who made what change at what point in time. This information is made available to HTTP clients with a [provenance (audit) feature](https://github.com/trellis-ldp/trellis/wiki/Resource-Provenance--(Audit)) that is part of every Trellis resource, though clients will need elevated privileges in order to access this information.
 
 ## Authentication and Authorization
 
-Clients can authenticate to a Trellis repository with basic auth, token-based (JWT) auth or they can access the server anonymously. Each mechanism can be turned on or off with some simple runtime configuration values. More information about how Trellis authenticates users can be found on the [Authentication](https://github.com/trellis-ldp/trellis/wiki/Authentication) page.
+Clients can authenticate to a Trellis repository with either basic auth or with JWT tokens. **JWT-based authentication is recommended**. Each mechanism can be turned on or off with configuration values. More information about how Trellis authenticates users can be found on the [Authentication](https://github.com/trellis-ldp/trellis/wiki/Authentication) page. Furthermore, Trellis authentication can tie into any standard OIDC identity provider.
 
 After a client is authenticated and a WebID is assigned to the agent, Authorization decisions can be controlled with WebAC, an RDF vocabulary for defining access to resources. For more information and examples, please visit the [Authorization](https://github.com/trellis-ldp/trellis/wiki/Authorization) page.
 
