@@ -13,11 +13,11 @@ These triples are read-only: there is no way to change or manipulate them. Blank
 @prefix prov:  <http://www.w3.org/ns/prov#> .
 @prefix dc:  <http://purl.org/dc/terms/> .
 
-<https://example.com/repository/resource>
+<https://example.com/container/resource>
         dc:title     "Resource"@eng ;
-        dc:publisher <https://example.com/repository> .
+        dc:publisher <https://example.com/> .
 
-<https://example.com/repository/resource>
+<https://example.com/container/resource>
         prov:wasGeneratedBy  _:b0 .
 
 _:b0    rdf:type                prov:Activity ;
@@ -25,7 +25,7 @@ _:b0    rdf:type                prov:Activity ;
         prov:wasAssociatedWith  <https://example.com/users/1> ;
         prov:atTime             "2017-10-23T19:23:00.512Z"^^xsd:dateTime .
             
-<https://example.com/repository/resource>
+<https://example.com/container/resource>
         prov:wasGeneratedBy  _:b1 .
 
 _:b1    rdf:type                prov:Activity ;
@@ -33,7 +33,7 @@ _:b1    rdf:type                prov:Activity ;
         prov:wasAssociatedWith  <https://example.com/users/2> ;
         prov:atTime             "2017-10-23T19:39:54.435Z"^^xsd:dateTime .
 
-<https://example.com/repository/resource>
+<https://example.com/container/resource>
         prov:wasGeneratedBy  _:b2 .
 
 _:b2    rdf:type                prov:Activity ;
