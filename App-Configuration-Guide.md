@@ -158,7 +158,7 @@ jsonld:
 | cacheExpireHours | 24 | The number of hours that a JSON-LD profile value will be stored in a cache. |
 | cacheSize | 100 | The number of entries stored in the JSON-LD profile cache. |
 
-## Alternate HTML Representation
+## Alternative HTML Representation
 The Trellis RDFa module includes a configurable HTMLSerializer.  It accepts the following optional asset configuration options.
 
 For example, to configure the HTML to produce a table, one can opt to use the `resource-table.mustache` template.  
