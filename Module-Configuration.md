@@ -56,7 +56,7 @@ The configuration keys for each module are described here:
 
 * `trellis.oauth.keystore-path` - The path to a Java Keystore
 * `trellis.oauth.keystore-credentials` - The credentials for a Java Keystore
-* `trellis.oauth.keystore-ids` - A whitelist of IDs for the Java Keystore
+* `trellis.oauth.keystore-ids` - An accept list of IDs for the Java Keystore
 * `trellis.oauth.shared-secret` - A shared secret, when using HMAC signatures
 * `trellis.oauth.jwk` - A URL for an external JWK document
 
@@ -70,8 +70,8 @@ The configuration keys for each module are described here:
 
 ### RDF generation
 
-* `trellis.io.jsonld-profiles` - A whitelist of JSON-LD profiles
-* `trellis.io.jsonld-domains` - A whitelist of JSON-LD domain names
+* `trellis.io.jsonld-profiles` - An accept list of JSON-LD profiles
+* `trellis.io.jsonld-domains` - An accept list of JSON-LD domain names
 * `trellis.io.relative-iris` - Whether to use relative IRIs in responses
 
 ### RDFa/HTML generation
