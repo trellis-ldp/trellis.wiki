@@ -153,8 +153,8 @@ jsonld:
 
 | Name | Default | Description |
 | ---- | ------- | ----------- |
-| contextWhitelist | an empty list | a user-supplied whitelist of valid JSON-LD profile values |
-| contextDomainWhitelist | an empty list | a user-supplied whitelist of domains for valid JSON-LD profile values |
+| contextWhitelist | an empty list | a user-supplied accept list of valid JSON-LD profile values |
+| contextDomainWhitelist | an empty list | a user-supplied accept list of domains for valid JSON-LD profile values |
 | cacheExpireHours | 24 | The number of hours that a JSON-LD profile value will be stored in a cache. |
 | cacheSize | 100 | The number of entries stored in the JSON-LD profile cache. |
 
