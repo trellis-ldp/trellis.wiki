@@ -11,6 +11,7 @@ services:
   trellis:
     image: trellisldp/trellis:latest
     environment:
+      TRELLIS_DB_DRIVER: org.postgresql.Driver
       TRELLIS_DB_USERNAME: changeme
       TRELLIS_DB_PASSWORD: changeme
       TRELLIS_DB_URL: jdbc:postgresql://db/db-name
