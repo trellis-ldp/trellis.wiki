@@ -1,9 +1,12 @@
 ## Current Development priorities
 
   * Formalization of API as part of a 1.0 release
-  * Requiring Java 11
 
 ## Completed Development
+
+### Late 2020
+
+  * Requiring Java 11
 
 ### Early 2020
 
