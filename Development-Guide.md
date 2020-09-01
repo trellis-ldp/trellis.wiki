@@ -2,7 +2,7 @@ As Trellis is still in a pre 1.0.0 release mode, it will follow the [release-ear
 
 ## JDK Version
 
-Code must compile and run on JDK 8 as well as the currently released LTS JDK version.
+Code must compile and run on JDK 11+.
 
 ## Checkstyle and Test coverage
 
