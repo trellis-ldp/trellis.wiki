@@ -24,7 +24,7 @@ In addition to accessing historical versions of a resource, it is also useful to
 
 ## Authentication and Authorization
 
-Clients can authenticate to a Trellis repository with either basic auth or with JWT tokens. **JWT-based authentication is recommended**. Each mechanism can be turned on or off with configuration values. More information about how Trellis authenticates users can be found on the [Authentication](https://github.com/trellis-ldp/trellis/wiki/Authentication) page. Furthermore, Trellis authentication can tie into any standard OIDC identity provider.
+Clients can authenticate to a Trellis repository using JWT tokens. This mechanism can be turned on or off with configuration values. More information about how Trellis authenticates users can be found on the [Authentication](https://github.com/trellis-ldp/trellis/wiki/Authentication) page. Furthermore, Trellis authentication can tie into any standard OIDC identity provider.
 
 After a client is authenticated and a WebID is assigned to the agent, Authorization decisions can be controlled with WebAC, an RDF vocabulary for defining access to resources. For more information and examples, please visit the [Authorization](https://github.com/trellis-ldp/trellis/wiki/Authorization) page.
 
