@@ -1,4 +1,4 @@
-There are two types of Authentication currently supported in Trellis: Basic Auth and Token-based Auth. One may enable one, both or neither in the server configuration.
+Trellis supports JWT Token-based Authentication
 
 ## JWT Authentication
 
@@ -32,16 +32,6 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ3ZWJpZCI6Imh0dHA6L
 The token consists of three Base64-encoded elements, each separated by a period (`.`). The first component is the JWT header, the second is the JSON claims and the third is a signature of the header and body. If the signature is not valid, the token will be rejected, and it is only possible to validate a signature with the secret key used to sign the token initially.
 
 JWT authentication is configured in Trellis by defining a key and identifying whether that key has already been base64 encoded.
-
-## Basic Authentication
-
-This is a mechanism by which users login with a username and password. This means that the Trellis system will need to manage these usernames and passwords (**Note**: it is recommended that this mechanism be reserved for a small number of (possibly) administrative users if it is enabled at all). Basic Authentication relies on an `Authorization` header that includes a Base64-encoded `username:password` string. When used over simple HTTP, this is an inherently insecure authentication mechanism.
-
-The users file that is consulted when a client logs in takes the following form:
-
-    username : password : webid
-
-where each field is separated by a colon (`:`). The WebID should be a URL, uniquely identifying the user.
 
 ## Anonymous Authentication
 
