@@ -6,8 +6,6 @@ The [architecture](https://github.com/trellis-ldp/trellis/wiki/Trellis-Architect
 
 The easiest way to install and run Trellis is to use Docker. All released artifacts are published on [Docker hub](https://hub.docker.com/u/trellisldp).
 
-It is also possible to [install Trellis manually](https://github.com/trellis-ldp/trellis/wiki/Manual-Installation). For that, [downloads](https://www.trellisldp.org/download.html) and [installation instructions](https://www.trellisldp.org/download.html) are available at the project website.
-
 For developers extending Trellis, all Java components are available on Maven Central. They can be included in a Maven project with these coordinates:
 
     <dependency>
