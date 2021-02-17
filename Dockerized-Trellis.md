@@ -9,21 +9,20 @@ Here is a compose stack that configures the Trellis service with PostgreSQL data
 version: "3"
 services:
   trellis:
-    image: trellisldp/trellis:latest
+    image: trellisldp/trellis-postgresql:latest
     environment:
-      TRELLIS_DB_DRIVER: org.postgresql.Driver
-      TRELLIS_DB_USERNAME: changeme
-      TRELLIS_DB_PASSWORD: changeme
-      TRELLIS_DB_URL: jdbc:postgresql://db/db-name
+      MP_JWT_VERIFY_PUBLICKEY_LOCATION: "https://idp.example.com/jwks"
+      QUARKUS_DATASOURCE_USERNAME: trellis
+      QUARKUS_DATASOURCE_PASSWORD: trellis
+      QUARKUS_DATASOURCE_JDBC_URL: jdbc:postgresql://db/trellis
+      TRELLIS_FILE_BINARY_PATH: /opt/trellis/data/binary
+      TRELLIS_FILE_MEMENTO_PATH: /opt/trellis/data/memento
     ports:
       - 80:8080
     depends_on:
       - db
     volumes:
       - /local/trellis/data:/opt/trellis/data
-      - /local/trellis/log:/opt/trellis/log
-      # Please see note below about the ./etc directory
-      # - /local/trellis/etc:/opt/trellis/etc
   db:
     image: postgres
     environment:
@@ -35,9 +34,7 @@ services:
       - /local/postgresql/data/folder:/var/lib/postgresql/data/pgdata/mydata
 ```
 
-The first half of the YAML document is a minimal configuration for the Trellis LDP service, exposing that service on the Docker host's port 80. The "db" service specifies a PostgreSQL Docker image, which is pulled from Docker Hub and run with the listed environment variables pass into it. These reflect the defaults configured in the Trellis Docker image. It also specifies a data directory for database persistence and maps that path to a folder on the Docker host. The trellis data volumes contain file-based resources (e.g. binaries and mementos), application logs and configuration files.
-
-**Note**: the example above suggests mapping /opt/trellis/etc to a local directory. If you plan to enable this configuration, you will need to manage the Trellis config.yml file yourself. To do this, please first make a copy of [config.yml](https://github.com/trellis-ldp/trellis/blob/master/platform/server/src/dist/etc/config.yml), placing it in the `./etc` directory, as the Trellis server will need that file to start up correctly.
+The first half of the YAML document is a minimal configuration for the Trellis LDP service, exposing that service on the Docker host's port 80. The "db" service specifies a PostgreSQL Docker image, which is pulled from Docker Hub and run with the listed environment variables pass into it. These reflect the defaults configured in the Trellis Docker image. It also specifies a data directory for database persistence and maps that path to a folder on the Docker host. The trellis data volumes contain file-based resources (e.g. binaries and mementos).
 
 To launch this Trellis stack on a single machine, save it as "docker-compose.yml". Then run `docker-compose up` in the same directory. (Installation of the Docker engine and Docker Compose are required.)
 
