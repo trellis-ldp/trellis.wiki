@@ -48,18 +48,6 @@ The configuration keys for each module are described here:
 * `trellis.auth.admin-users` - Users who should be considered admins
 * `trellis.auth.realm` - The authentication realm to use (default=`trellis`)
 
-#### Basic authentication
-
-* `trellis.auth.basic.credentials` - The path to a credentials file
-
-#### OAuth authentication
-
-* `trellis.oauth.keystore-path` - The path to a Java Keystore
-* `trellis.oauth.keystore-credentials` - The credentials for a Java Keystore
-* `trellis.oauth.keystore-ids` - An accept list of IDs for the Java Keystore
-* `trellis.oauth.shared-secret` - A shared secret, when using HMAC signatures
-* `trellis.oauth.jwk` - A URL for an external JWK document
-
 #### WebACL
 
 * `trellis.webac.challenges` - The challenges to use, separated by comma (e.g. `Basic,Bearer`)
@@ -70,9 +58,9 @@ The configuration keys for each module are described here:
 
 ### RDF generation
 
-* `trellis.io.jsonld-profiles` - An accept list of JSON-LD profiles
-* `trellis.io.jsonld-domains` - An accept list of JSON-LD domain names
-* `trellis.io.relative-iris` - Whether to use relative IRIs in responses
+* `trellis.jena.jsonld-profiles` - An accept list of JSON-LD profiles
+* `trellis.jena.jsonld-domains` - An accept list of JSON-LD domain names
+* `trellis.jena.relative-iris` - Whether to use relative IRIs in responses
 
 ### RDFa/HTML generation
 
@@ -108,10 +96,6 @@ The configuration keys for each module are described here:
 * `trellis.kafka.topic` - The Kafka topic name
 
 ### Application wrappers
-
-#### Dropwizard application wrapper
-
-* `trellis.dropwizard.initialize-root` - Whether to initialize the root resource
 
 #### Quarkus application wrapper
 
