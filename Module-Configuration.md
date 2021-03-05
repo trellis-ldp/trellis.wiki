@@ -73,28 +73,6 @@ The configuration keys for each module are described here:
 
 * `trellis.namespace.mapping` - A key-value mapping for namespaces (e.g. `dc11=http://purl.org/dc/elements/1.1/, dc=http://purl.org/dc/terms/`)
 
-### Notifications
-
-#### AMQP
-
-* `trellis.amqp.uri` - The AMQP broker URI
-* `trellis.amqp.exchange-name` - The AMQP exchange name
-* `trellis.amqp.routing-key` - The AMQP routing key
-* `trellis.amqp.mandatory` - The AMQP mandatory property
-* `trellis.amqp.immediate` - The AMQP immediate property
-
-#### JMS
-
-* `trellis.jms.url` - The connection URL for the JMS broker
-* `trellis.jms.queue` - The JMS queue name
-* `trellis.jms.username` - The username for connecting to the JMS broker
-* `trellis.jms.password` - The password for connecting to the JMS broker
-* `trellis.jms.use-queue` - Whether events should be published to a queue (`false` publishes to a topic)
-
-#### Kafka
-
-* `trellis.kafka.topic` - The Kafka topic name
-
 ### Application wrappers
 
 #### Quarkus application wrapper
