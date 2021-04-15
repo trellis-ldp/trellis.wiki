@@ -12,9 +12,9 @@ services:
     image: trellisldp/trellis-postgresql:latest
     environment:
       MP_JWT_VERIFY_PUBLICKEY_LOCATION: "https://idp.example.com/jwks"
-      QUARKUS_DATASOURCE_USERNAME: trellis
-      QUARKUS_DATASOURCE_PASSWORD: trellis
-      QUARKUS_DATASOURCE_JDBC_URL: jdbc:postgresql://db/trellis
+      QUARKUS_DATASOURCE_USERNAME: changeme
+      QUARKUS_DATASOURCE_PASSWORD: changeme
+      QUARKUS_DATASOURCE_JDBC_URL: jdbc:postgresql://db/db-name
       TRELLIS_FILE_BINARY_PATH: /opt/trellis/data/binary
       TRELLIS_FILE_MEMENTO_PATH: /opt/trellis/data/memento
     ports:
