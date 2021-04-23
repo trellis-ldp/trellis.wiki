@@ -1,6 +1,6 @@
 ## Current Development priorities
 
-  * Formalization of API as part of a 1.0 release
+  * Split API into reactive and synchronous 
 
 ## Completed Development
 
