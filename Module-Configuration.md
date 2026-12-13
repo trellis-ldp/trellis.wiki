@@ -12,6 +12,8 @@ The configuration keys for each module are described here:
 * `trellis.http.jsonld-profile` - The default JSON-LD profile
 * `trellis.http.ldp-model-modifications` - Whether to permit LDP interaction model modifications
 * `trellis.http.memento-header-dates` - Whether to include Memento date headers
+* `trellis.http.path-chars-disallow` - Characters that are not allowed in resource paths (default=`<>{}`)
+* `trellis.http.path-chars-encode` - Characters that are URL-encoded in resource paths (default=``[]:?#`^\%"|``)
 * `trellis.http.patch-create` - Whether to support resource creation on PATCH requests
 * `trellis.http.precondition-required` - Whether to require preconditions on PUT
 * `trellis.http.put-uncontained` - Whether PUT requests create uncontained resources
@@ -39,19 +41,27 @@ The configuration keys for each module are described here:
 * `trellis.file.binary-path` - The base file path for the binary resources
 * `trellis.file.binary-hierarchy` - The levels of hierarchy for storing binaries
 * `trellis.file.binary-length` - The length of each hierarchy level (usually `2` or `3`)
+* `trellis.file.memento` - Whether to store mementos as files (default=`true`)
 * `trellis.file.memento-path` - The base file path for the memento resources
+* `trellis.file.digest-algorithm` - The digest algorithm used to name memento directories (default=`SHA-256`)
 * `trellis.file.namespace-path` - The path to a namespace document (formatted as JSON-LD)
 * `trellis.file.ldp-type` - Whether to include the LDP type on resource responses
 
 ### Access Control
 
 * `trellis.auth.admin-users` - Users who should be considered admins
-* `trellis.auth.realm` - The authentication realm to use (default=`trellis`)
 
 #### WebACL
 
+* `trellis.webac.enabled` - Whether to enforce WebAC authorization (default=`true`)
 * `trellis.webac.challenges` - The challenges to use, separated by comma (e.g. `Basic,Bearer`)
-* `trellis.webac.membership-check` - Whether to enforce WebAC on membership resources
+* `trellis.webac.realm` - The realm used in authentication challenges (default=`trellis`)
+* `trellis.webac.scope` - The scope used in authentication challenges
+* `trellis.webac.readable-methods` - Additional HTTP methods that require `acl:Read`, separated by comma (GET, HEAD and OPTIONS always do)
+* `trellis.webac.writable-methods` - Additional HTTP methods that require `acl:Write`, separated by comma
+* `trellis.webac.appendable-methods` - Additional HTTP methods that require `acl:Append`, separated by comma
+* `trellis.webac.membership-check` - Whether to enforce WebAC on membership resources (default=`false`)
+* `trellis.webac.initialize-root-acl` - Whether to create an ACL for the root resource at startup (default=`true`)
 * `trellis.webac.default-acl-location` - The location of a resource to initialize the root ACL (`file://`, `https://` or classpath locations are supported)
 
 ### RDF I/O processing
@@ -75,7 +85,7 @@ The configuration keys for each module are described here:
 
 ### Application wrappers
 
-#### Quarkus application wrapper
+#### Quarkus applications
 
 * `trellis.quarkus.profile-cache-size` - The size of the JSON-LD profile cache
 * `trellis.quarkus.profile-cache-expire-hours` - The number of hours after which items are removed from the profile cache

@@ -1,8 +1,15 @@
 ## Current Development priorities
 
-  * Split API into reactive and synchronous 
+  * S3 binary and memento storage, and SNS notifications, as an optional AWS variant of the applications
 
 ## Completed Development
+
+### Late 2026
+
+  * Requiring Java 21
+  * Quarkus 4, Jakarta EE 11 and Jackson 3
+  * Triplestore and PostgreSQL database applications built in the core project, replacing the separate Microprofile deployments
+  * Database schema managed with Flyway
 
 ### Late 2020
 
@@ -20,9 +27,9 @@
 ### Early 2019
 
   * Trellis API version [0.8 release](https://github.com/trellis-ldp/trellis/releases/tag/trellis-0.8.0)
-  * Additional persistence layers (e.g. [JDBC](https://github.com/trellis-ldp/trellis-ext-db), [Cassandra](https://github.com/trellis-ldp/trellis-cassandra))
+  * Additional persistence layers (e.g. [JDBC](https://github.com/trellis-ldp/trellis-ext-db), [Cassandra](https://github.com/trellis-ldp/trellis-cassandra)); these projects are now archived
   * Camel-based [async processing routes](https://github.com/trellis-ldp/camel-ldp-recipes) (e.g. elasticsearch, external triplestore)
-  * AWS-based [deployment options](https://github.com/trellis-ldp/trellis-ext-aws)
+  * AWS-based [deployment options](https://github.com/trellis-ldp/trellis-ext-aws) (now archived)
   * [Docker support](https://hub.docker.com/u/trellisldp/)
   * Code builds and runs on Java 11
 
