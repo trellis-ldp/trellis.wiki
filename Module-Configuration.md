@@ -16,6 +16,7 @@ The configuration keys for each module are described here:
 * `trellis.http.path-chars-encode` - Characters that are URL-encoded in resource paths (default=``[]:?#`^\%"|``)
 * `trellis.http.patch-create` - Whether to support resource creation on PATCH requests
 * `trellis.http.precondition-required` - Whether to require preconditions on PUT
+* `trellis.http.purge-binary-on-delete` - Whether to purge a binary's content when the resource is deleted (default=`false`)
 * `trellis.http.put-uncontained` - Whether PUT requests create uncontained resources
 * `trellis.http.versioning` - Whether the HTTP layer creates mementos
 * `trellis.http.weak-etag` - Whether to use weak ETags in RDF responses
